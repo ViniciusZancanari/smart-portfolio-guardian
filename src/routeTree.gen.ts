@@ -14,6 +14,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppMetasRouteImport } from './routes/_app.metas'
 import { Route as AppFinanciamentoRouteImport } from './routes/_app.financiamento'
 import { Route as AppDashboardRouteImport } from './routes/_app.dashboard'
+import { Route as AppAnaliseRouteImport } from './routes/_app.analise'
 import { Route as AppProjetosIndexRouteImport } from './routes/_app.projetos.index'
 import { Route as AppProjetosNovoRouteImport } from './routes/_app.projetos.novo'
 import { Route as AppProjetosIdRouteImport } from './routes/_app.projetos.$id'
@@ -42,6 +43,11 @@ const AppDashboardRoute = AppDashboardRouteImport.update({
   path: '/dashboard',
   getParentRoute: () => AppRoute,
 } as any)
+const AppAnaliseRoute = AppAnaliseRouteImport.update({
+  id: '/analise',
+  path: '/analise',
+  getParentRoute: () => AppRoute,
+} as any)
 const AppProjetosIndexRoute = AppProjetosIndexRouteImport.update({
   id: '/projetos/',
   path: '/projetos/',
@@ -60,6 +66,7 @@ const AppProjetosIdRoute = AppProjetosIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/analise': typeof AppAnaliseRoute
   '/dashboard': typeof AppDashboardRoute
   '/financiamento': typeof AppFinanciamentoRoute
   '/metas': typeof AppMetasRoute
@@ -69,6 +76,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/analise': typeof AppAnaliseRoute
   '/dashboard': typeof AppDashboardRoute
   '/financiamento': typeof AppFinanciamentoRoute
   '/metas': typeof AppMetasRoute
@@ -80,6 +88,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/_app': typeof AppRouteWithChildren
+  '/_app/analise': typeof AppAnaliseRoute
   '/_app/dashboard': typeof AppDashboardRoute
   '/_app/financiamento': typeof AppFinanciamentoRoute
   '/_app/metas': typeof AppMetasRoute
@@ -91,6 +100,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/analise'
     | '/dashboard'
     | '/financiamento'
     | '/metas'
@@ -100,6 +110,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/analise'
     | '/dashboard'
     | '/financiamento'
     | '/metas'
@@ -110,6 +121,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/_app'
+    | '/_app/analise'
     | '/_app/dashboard'
     | '/_app/financiamento'
     | '/_app/metas'
@@ -160,6 +172,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppDashboardRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/analise': {
+      id: '/_app/analise'
+      path: '/analise'
+      fullPath: '/analise'
+      preLoaderRoute: typeof AppAnaliseRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/_app/projetos/': {
       id: '/_app/projetos/'
       path: '/projetos'
@@ -185,6 +204,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface AppRouteChildren {
+  AppAnaliseRoute: typeof AppAnaliseRoute
   AppDashboardRoute: typeof AppDashboardRoute
   AppFinanciamentoRoute: typeof AppFinanciamentoRoute
   AppMetasRoute: typeof AppMetasRoute
@@ -194,6 +214,7 @@ interface AppRouteChildren {
 }
 
 const AppRouteChildren: AppRouteChildren = {
+  AppAnaliseRoute: AppAnaliseRoute,
   AppDashboardRoute: AppDashboardRoute,
   AppFinanciamentoRoute: AppFinanciamentoRoute,
   AppMetasRoute: AppMetasRoute,
