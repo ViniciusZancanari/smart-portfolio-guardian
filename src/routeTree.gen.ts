@@ -9,38 +9,141 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as AppRouteImport } from './routes/_app'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AppMetasRouteImport } from './routes/_app.metas'
+import { Route as AppFinanciamentoRouteImport } from './routes/_app.financiamento'
+import { Route as AppDashboardRouteImport } from './routes/_app.dashboard'
+import { Route as AppAnaliseRouteImport } from './routes/_app.analise'
+import { Route as AppProjetosIndexRouteImport } from './routes/_app.projetos.index'
+import { Route as AppProjetosNovoRouteImport } from './routes/_app.projetos.novo'
+import { Route as AppProjetosIdRouteImport } from './routes/_app.projetos.$id'
 
+const AppRoute = AppRouteImport.update({
+  id: '/_app',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AppMetasRoute = AppMetasRouteImport.update({
+  id: '/metas',
+  path: '/metas',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppFinanciamentoRoute = AppFinanciamentoRouteImport.update({
+  id: '/financiamento',
+  path: '/financiamento',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppDashboardRoute = AppDashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppAnaliseRoute = AppAnaliseRouteImport.update({
+  id: '/analise',
+  path: '/analise',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppProjetosIndexRoute = AppProjetosIndexRouteImport.update({
+  id: '/projetos/',
+  path: '/projetos/',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppProjetosNovoRoute = AppProjetosNovoRouteImport.update({
+  id: '/projetos/novo',
+  path: '/projetos/novo',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppProjetosIdRoute = AppProjetosIdRouteImport.update({
+  id: '/projetos/$id',
+  path: '/projetos/$id',
+  getParentRoute: () => AppRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/analise': typeof AppAnaliseRoute
+  '/dashboard': typeof AppDashboardRoute
+  '/financiamento': typeof AppFinanciamentoRoute
+  '/metas': typeof AppMetasRoute
+  '/projetos/$id': typeof AppProjetosIdRoute
+  '/projetos/novo': typeof AppProjetosNovoRoute
+  '/projetos/': typeof AppProjetosIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/analise': typeof AppAnaliseRoute
+  '/dashboard': typeof AppDashboardRoute
+  '/financiamento': typeof AppFinanciamentoRoute
+  '/metas': typeof AppMetasRoute
+  '/projetos/$id': typeof AppProjetosIdRoute
+  '/projetos/novo': typeof AppProjetosNovoRoute
+  '/projetos': typeof AppProjetosIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_app': typeof AppRouteWithChildren
+  '/_app/analise': typeof AppAnaliseRoute
+  '/_app/dashboard': typeof AppDashboardRoute
+  '/_app/financiamento': typeof AppFinanciamentoRoute
+  '/_app/metas': typeof AppMetasRoute
+  '/_app/projetos/$id': typeof AppProjetosIdRoute
+  '/_app/projetos/novo': typeof AppProjetosNovoRoute
+  '/_app/projetos/': typeof AppProjetosIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/analise'
+    | '/dashboard'
+    | '/financiamento'
+    | '/metas'
+    | '/projetos/$id'
+    | '/projetos/novo'
+    | '/projetos/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/analise'
+    | '/dashboard'
+    | '/financiamento'
+    | '/metas'
+    | '/projetos/$id'
+    | '/projetos/novo'
+    | '/projetos'
+  id:
+    | '__root__'
+    | '/'
+    | '/_app'
+    | '/_app/analise'
+    | '/_app/dashboard'
+    | '/_app/financiamento'
+    | '/_app/metas'
+    | '/_app/projetos/$id'
+    | '/_app/projetos/novo'
+    | '/_app/projetos/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AppRoute: typeof AppRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/_app': {
+      id: '/_app'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,22 +151,84 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_app/metas': {
+      id: '/_app/metas'
+      path: '/metas'
+      fullPath: '/metas'
+      preLoaderRoute: typeof AppMetasRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/financiamento': {
+      id: '/_app/financiamento'
+      path: '/financiamento'
+      fullPath: '/financiamento'
+      preLoaderRoute: typeof AppFinanciamentoRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/dashboard': {
+      id: '/_app/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof AppDashboardRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/analise': {
+      id: '/_app/analise'
+      path: '/analise'
+      fullPath: '/analise'
+      preLoaderRoute: typeof AppAnaliseRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/projetos/': {
+      id: '/_app/projetos/'
+      path: '/projetos'
+      fullPath: '/projetos/'
+      preLoaderRoute: typeof AppProjetosIndexRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/projetos/novo': {
+      id: '/_app/projetos/novo'
+      path: '/projetos/novo'
+      fullPath: '/projetos/novo'
+      preLoaderRoute: typeof AppProjetosNovoRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/projetos/$id': {
+      id: '/_app/projetos/$id'
+      path: '/projetos/$id'
+      fullPath: '/projetos/$id'
+      preLoaderRoute: typeof AppProjetosIdRouteImport
+      parentRoute: typeof AppRoute
+    }
   }
 }
 
+interface AppRouteChildren {
+  AppAnaliseRoute: typeof AppAnaliseRoute
+  AppDashboardRoute: typeof AppDashboardRoute
+  AppFinanciamentoRoute: typeof AppFinanciamentoRoute
+  AppMetasRoute: typeof AppMetasRoute
+  AppProjetosIdRoute: typeof AppProjetosIdRoute
+  AppProjetosNovoRoute: typeof AppProjetosNovoRoute
+  AppProjetosIndexRoute: typeof AppProjetosIndexRoute
+}
+
+const AppRouteChildren: AppRouteChildren = {
+  AppAnaliseRoute: AppAnaliseRoute,
+  AppDashboardRoute: AppDashboardRoute,
+  AppFinanciamentoRoute: AppFinanciamentoRoute,
+  AppMetasRoute: AppMetasRoute,
+  AppProjetosIdRoute: AppProjetosIdRoute,
+  AppProjetosNovoRoute: AppProjetosNovoRoute,
+  AppProjetosIndexRoute: AppProjetosIndexRoute,
+}
+
+const AppRouteWithChildren = AppRoute._addFileChildren(AppRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AppRoute: AppRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}
