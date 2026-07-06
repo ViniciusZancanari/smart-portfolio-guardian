@@ -72,7 +72,8 @@ const activityStatusMeta: Record<Activity["status"], { label: string; icon: type
 };
 
 function ProjetoDetalhe() {
-  const { project: p } = Route.useLoaderData();
+  const data = Route.useLoaderData() as { project: (typeof projects)[number] };
+  const p = data.project;
   const [activities, setActivities] = useState<Activity[]>(
     allActivities.filter((a) => a.projetoId === p.id)
   );
