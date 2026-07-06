@@ -13,6 +13,7 @@ import { Route as AppRouteImport } from './routes/_app'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppDashboardRouteImport } from './routes/_app.dashboard'
 import { Route as AppProjetosIndexRouteImport } from './routes/_app.projetos.index'
+import { Route as AppProjetosNovoRouteImport } from './routes/_app.projetos.novo'
 
 const AppRoute = AppRouteImport.update({
   id: '/_app',
@@ -33,15 +34,22 @@ const AppProjetosIndexRoute = AppProjetosIndexRouteImport.update({
   path: '/projetos/',
   getParentRoute: () => AppRoute,
 } as any)
+const AppProjetosNovoRoute = AppProjetosNovoRouteImport.update({
+  id: '/projetos/novo',
+  path: '/projetos/novo',
+  getParentRoute: () => AppRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/dashboard': typeof AppDashboardRoute
+  '/projetos/novo': typeof AppProjetosNovoRoute
   '/projetos/': typeof AppProjetosIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/dashboard': typeof AppDashboardRoute
+  '/projetos/novo': typeof AppProjetosNovoRoute
   '/projetos': typeof AppProjetosIndexRoute
 }
 export interface FileRoutesById {
@@ -49,14 +57,21 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/_app': typeof AppRouteWithChildren
   '/_app/dashboard': typeof AppDashboardRoute
+  '/_app/projetos/novo': typeof AppProjetosNovoRoute
   '/_app/projetos/': typeof AppProjetosIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/dashboard' | '/projetos/'
+  fullPaths: '/' | '/dashboard' | '/projetos/novo' | '/projetos/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/dashboard' | '/projetos'
-  id: '__root__' | '/' | '/_app' | '/_app/dashboard' | '/_app/projetos/'
+  to: '/' | '/dashboard' | '/projetos/novo' | '/projetos'
+  id:
+    | '__root__'
+    | '/'
+    | '/_app'
+    | '/_app/dashboard'
+    | '/_app/projetos/novo'
+    | '/_app/projetos/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -94,16 +109,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppProjetosIndexRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/projetos/novo': {
+      id: '/_app/projetos/novo'
+      path: '/projetos/novo'
+      fullPath: '/projetos/novo'
+      preLoaderRoute: typeof AppProjetosNovoRouteImport
+      parentRoute: typeof AppRoute
+    }
   }
 }
 
 interface AppRouteChildren {
   AppDashboardRoute: typeof AppDashboardRoute
+  AppProjetosNovoRoute: typeof AppProjetosNovoRoute
   AppProjetosIndexRoute: typeof AppProjetosIndexRoute
 }
 
 const AppRouteChildren: AppRouteChildren = {
   AppDashboardRoute: AppDashboardRoute,
+  AppProjetosNovoRoute: AppProjetosNovoRoute,
   AppProjetosIndexRoute: AppProjetosIndexRoute,
 }
 
