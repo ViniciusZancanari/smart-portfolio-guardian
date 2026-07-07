@@ -127,7 +127,9 @@ function ProjetoDetalhe() {
               <Link to="/projetos"><ArrowLeft className="mr-1 h-4 w-4" /> Voltar</Link>
             </Button>
             <Button variant="outline"><Archive className="mr-1 h-4 w-4" /> Arquivar</Button>
-            <Button className="bg-primary-gradient shadow-elevated"><Pencil className="mr-1 h-4 w-4" /> Editar</Button>
+            <Button asChild className="bg-primary-gradient shadow-elevated">
+              <Link to="/projetos/$id/editar" params={{ id: p.id }}><Pencil className="mr-1 h-4 w-4" /> Editar</Link>
+            </Button>
           </>
         }
       />
