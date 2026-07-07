@@ -8,9 +8,9 @@ import { Card } from "@/components/ui/card";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ABGi Inova · Gestão de Portfólio Inteligente" },
+      { title: "Gestão de Portfólio Inteligente" },
       { name: "description", content: "Plataforma de priorização de projetos com impacto ESG, PD&I e incentivos fiscais." },
-      { property: "og:title", content: "ABGi Inova · Gestão de Portfólio Inteligente" },
+      { property: "og:title", content: "Gestão de Portfólio Inteligente" },
       { property: "og:description", content: "Priorize projetos com impacto ESG, PD&I e Lei do Bem em uma plataforma única e auditável." },
     ],
   }),
@@ -40,7 +40,7 @@ function LoginPage() {
               <span className="text-2xl">▶</span>
             </div>
             <span className="text-3xl font-semibold tracking-tight">
-              ABGi <span className="font-light">Inova.</span>
+              Gestão <span className="font-light">de Portfólio.</span>
             </span>
           </div>
           <h1 className="text-4xl font-semibold leading-tight tracking-tight">
@@ -91,14 +91,14 @@ function LoginPage() {
               Entrar
             </Button>
             <p className="text-center text-xs text-muted-foreground">
-              Ao continuar, você concorda com as políticas de segurança e compliance da ABGi.
+              Ao continuar, você concorda com as políticas de segurança e compliance da plataforma.
             </p>
           </form>
         </Card>
       </div>
 
       <p className="absolute bottom-4 z-10 text-xs text-primary-foreground/80">
-        © 2026 ABGi Inova · <Link to="/dashboard" className="underline">acesso demonstrativo</Link>
+        © 2026 Gestão de Portfólio Inteligente · <Link to="/dashboard" className="underline">acesso demonstrativo</Link>
       </p>
     </div>
   );

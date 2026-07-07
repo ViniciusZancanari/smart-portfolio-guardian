@@ -19,7 +19,7 @@ import { Plus, Search, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/_app/projetos/")({
   head: () => ({
     meta: [
-      { title: "Projetos · ABGi Inova" },
+      { title: "Projetos · Gestão de Portfólio Inteligente" },
       { name: "description", content: "Portfólio completo de projetos com score, status e aderência ESG." },
     ],
   }),

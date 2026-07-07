@@ -19,7 +19,7 @@ import { toast } from "sonner";
 
 export const Route = createFileRoute("/_app/financiamento/novo")({
   head: () => ({
-    meta: [{ title: "Nova Fonte de Financiamento · ABGi Inova" }],
+    meta: [{ title: "Nova Fonte de Financiamento · Gestão de Portfólio Inteligente" }],
   }),
   component: NovoFinanciamento,
 });

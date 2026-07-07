@@ -25,7 +25,7 @@ import { Plus, Pencil, Trash2, TrendingUp } from "lucide-react";
 export const Route = createFileRoute("/_app/financiamento")({
   head: () => ({
     meta: [
-      { title: "Fontes de Financiamento · ABGi Inova" },
+      { title: "Fontes de Financiamento · Gestão de Portfólio Inteligente" },
       { name: "description", content: "Visão consolidada de fomentos, incentivos fiscais e vigências do portfólio." },
     ],
   }),

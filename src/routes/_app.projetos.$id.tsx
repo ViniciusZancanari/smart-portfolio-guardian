@@ -48,7 +48,7 @@ import { toast } from "sonner";
 
 export const Route = createFileRoute("/_app/projetos/$id")({
   head: ({ params }) => ({
-    meta: [{ title: `${params.id} · ABGi Inova` }],
+    meta: [{ title: `${params.id} · Gestão de Portfólio Inteligente` }],
   }),
   loader: ({ params }) => {
     const project = projects.find((p) => p.id === params.id);

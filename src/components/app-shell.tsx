@@ -29,7 +29,7 @@ export function AppHeader() {
             <span className="text-lg">▶</span>
           </div>
           <span className="text-lg font-semibold tracking-tight">
-            ABGi <span className="font-light">Inova.</span>
+            Gestão <span className="font-light">de Portfólio.</span>
           </span>
         </Link>
 
