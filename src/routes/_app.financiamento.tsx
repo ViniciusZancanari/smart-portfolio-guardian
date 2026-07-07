@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -60,8 +60,8 @@ function Financiamento() {
         title="Fontes de Financiamento"
         subtitle="Fomentos, incentivos fiscais e vigências consolidados"
         actions={
-          <Button className="bg-primary-gradient shadow-elevated">
-            <Plus className="mr-1 h-4 w-4" /> Novo financiamento
+          <Button asChild className="bg-primary-gradient shadow-elevated">
+            <Link to="/financiamento/novo"><Plus className="mr-1 h-4 w-4" /> Novo financiamento</Link>
           </Button>
         }
       />
