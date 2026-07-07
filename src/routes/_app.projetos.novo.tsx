@@ -20,7 +20,7 @@ import { toast } from "sonner";
 
 export const Route = createFileRoute("/_app/projetos/novo")({
   head: () => ({
-    meta: [{ title: "Novo Projeto · ABGi Inova" }],
+    meta: [{ title: "Novo Projeto · Gestão de Portfólio Inteligente" }],
   }),
   component: NovoProjeto,
 });

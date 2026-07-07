@@ -54,7 +54,7 @@
 :root {
   --radius: 0.75rem;
 
-  /* ABGi Inova palette */
+  /* Gestão de Portfólio Inteligente palette */
   --cyan-brand: oklch(0.82 0.12 210);        /* #5AD3EC */
   --purple-brand: oklch(0.52 0.24 285);      /* #6B3EF5 */
   --gradient-header: linear-gradient(90deg, oklch(0.82 0.12 210) 0%, oklch(0.68 0.18 260) 50%, oklch(0.52 0.24 285) 100%);

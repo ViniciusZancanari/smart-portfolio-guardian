@@ -19,7 +19,7 @@ import {
 export const Route = createFileRoute("/_app/dashboard")({
   head: () => ({
     meta: [
-      { title: "Dashboard · ABGi Inova" },
+      { title: "Dashboard · Gestão de Portfólio Inteligente" },
       { name: "description", content: "Visão consolidada do portfólio: projetos ativos, atrasos, metas ESG e financiamentos." },
     ],
   }),

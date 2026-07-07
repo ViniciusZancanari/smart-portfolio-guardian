@@ -18,7 +18,7 @@ import { Plus, Leaf, Users, Scale, Link2 } from "lucide-react";
 export const Route = createFileRoute("/_app/metas")({
   head: () => ({
     meta: [
-      { title: "Metas ESG · ABGi Inova" },
+      { title: "Metas ESG · Gestão de Portfólio Inteligente" },
       { name: "description", content: "Metas ambientais, sociais e de governança vinculadas ao portfólio." },
     ],
   }),

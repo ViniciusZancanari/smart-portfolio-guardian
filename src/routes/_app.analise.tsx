@@ -12,7 +12,7 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/_app/analise")({
   head: () => ({
     meta: [
-      { title: "Análise Inteligente · ABGi Inova" },
+      { title: "Análise Inteligente · Gestão de Portfólio Inteligente" },
       { name: "description", content: "Insights gerados por IA sobre Lei do Bem, aderência ESG e priorização estratégica." },
     ],
   }),
