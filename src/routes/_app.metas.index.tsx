@@ -15,7 +15,7 @@ import { PageTitle } from "@/components/app-shell";
 import { esgGoals, projects } from "@/lib/mock-data";
 import { Plus, Leaf, Users, Scale, Link2 } from "lucide-react";
 
-export const Route = createFileRoute("/_app/metas")({
+export const Route = createFileRoute("/_app/metas/")({
   head: () => ({
     meta: [
       { title: "Metas ESG · Gestão de Portfólio Inteligente" },

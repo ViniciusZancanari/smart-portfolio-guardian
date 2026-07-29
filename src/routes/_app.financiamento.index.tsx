@@ -22,7 +22,7 @@ import {
 import { fundings, projects, formatBRL, type Funding } from "@/lib/mock-data";
 import { Plus, Pencil, Trash2, TrendingUp } from "lucide-react";
 
-export const Route = createFileRoute("/_app/financiamento")({
+export const Route = createFileRoute("/_app/financiamento/")({
   head: () => ({
     meta: [
       { title: "Fontes de Financiamento · Gestão de Portfólio Inteligente" },
