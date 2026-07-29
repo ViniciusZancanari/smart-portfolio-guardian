@@ -36,7 +36,7 @@ function ProjetosList() {
       if (status !== "todos" && p.status !== status) return false;
       if (pdi === "sim" && !p.pdi) return false;
       if (pdi === "nao" && p.pdi) return false;
-      if (q && !`${p.nome} ${p.id} ${p.area}`.toLowerCase().includes(q.toLowerCase())) return false;
+      if (q && !`${p.nome} ${p.id} ${p.codigo} ${p.area}`.toLowerCase().includes(q.toLowerCase())) return false;
       return true;
     });
   }, [q, status, pdi]);
