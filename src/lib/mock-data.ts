@@ -8,6 +8,7 @@ export type ProjectStatus =
 
 export type Project = {
   id: string;
+  codigo: string;
   nome: string;
   descricao: string;
   area: string;
@@ -17,6 +18,8 @@ export type Project = {
   contaContabil: string;
   score: number;
   pdi: boolean;
+  propriedadeIntelectual: boolean;
+  prioridade: boolean;
   leiDoBem: "elegivel" | "parcial" | "nao";
   progresso: number;
   paybackMeses: number;
@@ -42,6 +45,7 @@ export const statusLabel: Record<ProjectStatus, string> = {
 export const projects: Project[] = [
   {
     id: "PRJ-001",
+    codigo: "INV-2024-014",
     nome: "Reator Catalítico de Baixa Emissão",
     descricao:
       "Desenvolvimento de reator com nova formulação catalítica reduzindo emissões de CO₂ em 42% no processo produtivo.",
@@ -52,6 +56,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.014",
     score: 92,
     pdi: true,
+    propriedadeIntelectual: true,
+    prioridade: true,
     leiDoBem: "elegivel",
     progresso: 68,
     paybackMeses: 18,
@@ -66,6 +72,7 @@ export const projects: Project[] = [
   },
   {
     id: "PRJ-002",
+    codigo: "INV-2024-021",
     nome: "Plataforma de Rastreabilidade Social",
     descricao:
       "Sistema blockchain para rastrear origem de matérias-primas e impacto em comunidades fornecedoras.",
@@ -76,6 +83,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.021",
     score: 84,
     pdi: true,
+    propriedadeIntelectual: true,
+    prioridade: false,
     leiDoBem: "parcial",
     progresso: 41,
     paybackMeses: 24,
@@ -90,6 +99,7 @@ export const projects: Project[] = [
   },
   {
     id: "PRJ-003",
+    codigo: "INV-2024-033",
     nome: "IA para Otimização Energética",
     descricao:
       "Modelos preditivos para redução de consumo energético em plantas fabris utilizando dados de sensoriamento.",
@@ -100,6 +110,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.033",
     score: 78,
     pdi: true,
+    propriedadeIntelectual: false,
+    prioridade: true,
     leiDoBem: "elegivel",
     progresso: 22,
     paybackMeses: 14,
@@ -114,6 +126,7 @@ export const projects: Project[] = [
   },
   {
     id: "PRJ-004",
+    codigo: "INV-2025-041",
     nome: "Bioplástico a partir de Resíduo Agroindustrial",
     descricao:
       "Rota de síntese verde para produção de biopolímero a partir de bagaço de cana e cascas de frutas.",
@@ -124,6 +137,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.041",
     score: 71,
     pdi: true,
+    propriedadeIntelectual: true,
+    prioridade: true,
     leiDoBem: "elegivel",
     progresso: 8,
     paybackMeses: 30,
@@ -138,6 +153,7 @@ export const projects: Project[] = [
   },
   {
     id: "PRJ-005",
+    codigo: "INV-2025-055",
     nome: "Programa de Inclusão Técnica Regional",
     descricao:
       "Capacitação técnica de 1.200 jovens de comunidades adjacentes às plantas, com trilha de contratação.",
@@ -148,6 +164,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.055",
     score: 76,
     pdi: false,
+    propriedadeIntelectual: false,
+    prioridade: false,
     leiDoBem: "nao",
     progresso: 54,
     paybackMeses: 36,
@@ -162,6 +180,7 @@ export const projects: Project[] = [
   },
   {
     id: "PRJ-006",
+    codigo: "INV-2025-062",
     nome: "Tratamento Avançado de Efluentes",
     descricao:
       "Membrana cerâmica de alta seletividade para tratamento de efluentes industriais e reúso de água.",
@@ -172,6 +191,8 @@ export const projects: Project[] = [
     contaContabil: "3.1.02.062",
     score: 58,
     pdi: true,
+    propriedadeIntelectual: true,
+    prioridade: false,
     leiDoBem: "parcial",
     progresso: 33,
     paybackMeses: 42,
