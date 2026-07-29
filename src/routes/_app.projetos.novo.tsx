@@ -125,6 +125,27 @@ function NovoProjeto() {
                 </SelectContent>
               </Select>
             </div>
+            <div className="space-y-1.5">
+              <Label>Gera propriedade intelectual?</Label>
+              <Select defaultValue="nao">
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="sim">Sim</SelectItem>
+                  <SelectItem value="nao">Não</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+            <div className="space-y-1.5">
+              <Label>Prioridade para a empresa?</Label>
+              <Select defaultValue="nao">
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="sim">Sim</SelectItem>
+                  <SelectItem value="nao">Não</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+
             <div className="space-y-1.5 md:col-span-3">
               <Label>Palavras-chave</Label>
               <div className="flex flex-wrap items-center gap-2 rounded-md border border-input bg-background p-2">
