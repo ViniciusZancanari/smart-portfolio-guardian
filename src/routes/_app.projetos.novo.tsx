@@ -64,7 +64,11 @@ function NovoProjeto() {
         <Card className="border-border/60 shadow-card">
           <CardHeader><CardTitle className="text-base">Identificação</CardTitle></CardHeader>
           <CardContent className="grid gap-4 md:grid-cols-2">
-            <div className="space-y-1.5 md:col-span-2">
+            <div className="space-y-1.5">
+              <Label htmlFor="codigo">Código do projeto <span className="text-destructive">*</span></Label>
+              <Input id="codigo" required placeholder="Ex.: INV-2025-071" />
+            </div>
+            <div className="space-y-1.5">
               <Label htmlFor="nome">Nome do projeto <span className="text-destructive">*</span></Label>
               <Input id="nome" required placeholder="Ex.: Reator Catalítico de Baixa Emissão" />
             </div>
