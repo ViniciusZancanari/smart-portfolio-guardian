@@ -43,6 +43,9 @@ function EditarProjeto() {
   const navigate = useNavigate();
   const { id } = Route.useParams();
 
+  const [codigo, setCodigo] = useState(p.codigo);
+  const [propIntel, setPropIntel] = useState<string>(p.propriedadeIntelectual ? "sim" : "nao");
+  const [prioridade, setPrioridade] = useState<string>(p.prioridade ? "sim" : "nao");
   const [nome, setNome] = useState(p.nome);
   const [descricao, setDescricao] = useState(p.descricao);
   const [area, setArea] = useState(p.area);
