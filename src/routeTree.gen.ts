@@ -11,11 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as AppRouteImport } from './routes/_app'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AppMetasRouteImport } from './routes/_app.metas'
-import { Route as AppFinanciamentoRouteImport } from './routes/_app.financiamento'
 import { Route as AppDashboardRouteImport } from './routes/_app.dashboard'
 import { Route as AppAnaliseRouteImport } from './routes/_app.analise'
 import { Route as AppProjetosIndexRouteImport } from './routes/_app.projetos.index'
+import { Route as AppMetasIndexRouteImport } from './routes/_app.metas.index'
+import { Route as AppFinanciamentoIndexRouteImport } from './routes/_app.financiamento.index'
 import { Route as AppProjetosNovoRouteImport } from './routes/_app.projetos.novo'
 import { Route as AppProjetosIdRouteImport } from './routes/_app.projetos.$id'
 import { Route as AppMetasNovaRouteImport } from './routes/_app.metas.nova'
@@ -30,16 +30,6 @@ const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
-} as any)
-const AppMetasRoute = AppMetasRouteImport.update({
-  id: '/metas',
-  path: '/metas',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppFinanciamentoRoute = AppFinanciamentoRouteImport.update({
-  id: '/financiamento',
-  path: '/financiamento',
-  getParentRoute: () => AppRoute,
 } as any)
 const AppDashboardRoute = AppDashboardRouteImport.update({
   id: '/dashboard',
@@ -56,6 +46,16 @@ const AppProjetosIndexRoute = AppProjetosIndexRouteImport.update({
   path: '/projetos/',
   getParentRoute: () => AppRoute,
 } as any)
+const AppMetasIndexRoute = AppMetasIndexRouteImport.update({
+  id: '/metas/',
+  path: '/metas/',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppFinanciamentoIndexRoute = AppFinanciamentoIndexRouteImport.update({
+  id: '/financiamento/',
+  path: '/financiamento/',
+  getParentRoute: () => AppRoute,
+} as any)
 const AppProjetosNovoRoute = AppProjetosNovoRouteImport.update({
   id: '/projetos/novo',
   path: '/projetos/novo',
@@ -67,14 +67,14 @@ const AppProjetosIdRoute = AppProjetosIdRouteImport.update({
   getParentRoute: () => AppRoute,
 } as any)
 const AppMetasNovaRoute = AppMetasNovaRouteImport.update({
-  id: '/nova',
-  path: '/nova',
-  getParentRoute: () => AppMetasRoute,
+  id: '/metas/nova',
+  path: '/metas/nova',
+  getParentRoute: () => AppRoute,
 } as any)
 const AppFinanciamentoNovoRoute = AppFinanciamentoNovoRouteImport.update({
-  id: '/novo',
-  path: '/novo',
-  getParentRoute: () => AppFinanciamentoRoute,
+  id: '/financiamento/novo',
+  path: '/financiamento/novo',
+  getParentRoute: () => AppRoute,
 } as any)
 const AppProjetosIdEditarRoute = AppProjetosIdEditarRouteImport.update({
   id: '/editar',
@@ -86,12 +86,12 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/analise': typeof AppAnaliseRoute
   '/dashboard': typeof AppDashboardRoute
-  '/financiamento': typeof AppFinanciamentoRouteWithChildren
-  '/metas': typeof AppMetasRouteWithChildren
   '/financiamento/novo': typeof AppFinanciamentoNovoRoute
   '/metas/nova': typeof AppMetasNovaRoute
   '/projetos/$id': typeof AppProjetosIdRouteWithChildren
   '/projetos/novo': typeof AppProjetosNovoRoute
+  '/financiamento/': typeof AppFinanciamentoIndexRoute
+  '/metas/': typeof AppMetasIndexRoute
   '/projetos/': typeof AppProjetosIndexRoute
   '/projetos/$id/editar': typeof AppProjetosIdEditarRoute
 }
@@ -99,12 +99,12 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/analise': typeof AppAnaliseRoute
   '/dashboard': typeof AppDashboardRoute
-  '/financiamento': typeof AppFinanciamentoRouteWithChildren
-  '/metas': typeof AppMetasRouteWithChildren
   '/financiamento/novo': typeof AppFinanciamentoNovoRoute
   '/metas/nova': typeof AppMetasNovaRoute
   '/projetos/$id': typeof AppProjetosIdRouteWithChildren
   '/projetos/novo': typeof AppProjetosNovoRoute
+  '/financiamento': typeof AppFinanciamentoIndexRoute
+  '/metas': typeof AppMetasIndexRoute
   '/projetos': typeof AppProjetosIndexRoute
   '/projetos/$id/editar': typeof AppProjetosIdEditarRoute
 }
@@ -114,12 +114,12 @@ export interface FileRoutesById {
   '/_app': typeof AppRouteWithChildren
   '/_app/analise': typeof AppAnaliseRoute
   '/_app/dashboard': typeof AppDashboardRoute
-  '/_app/financiamento': typeof AppFinanciamentoRouteWithChildren
-  '/_app/metas': typeof AppMetasRouteWithChildren
   '/_app/financiamento/novo': typeof AppFinanciamentoNovoRoute
   '/_app/metas/nova': typeof AppMetasNovaRoute
   '/_app/projetos/$id': typeof AppProjetosIdRouteWithChildren
   '/_app/projetos/novo': typeof AppProjetosNovoRoute
+  '/_app/financiamento/': typeof AppFinanciamentoIndexRoute
+  '/_app/metas/': typeof AppMetasIndexRoute
   '/_app/projetos/': typeof AppProjetosIndexRoute
   '/_app/projetos/$id/editar': typeof AppProjetosIdEditarRoute
 }
@@ -129,12 +129,12 @@ export interface FileRouteTypes {
     | '/'
     | '/analise'
     | '/dashboard'
-    | '/financiamento'
-    | '/metas'
     | '/financiamento/novo'
     | '/metas/nova'
     | '/projetos/$id'
     | '/projetos/novo'
+    | '/financiamento/'
+    | '/metas/'
     | '/projetos/'
     | '/projetos/$id/editar'
   fileRoutesByTo: FileRoutesByTo
@@ -142,12 +142,12 @@ export interface FileRouteTypes {
     | '/'
     | '/analise'
     | '/dashboard'
-    | '/financiamento'
-    | '/metas'
     | '/financiamento/novo'
     | '/metas/nova'
     | '/projetos/$id'
     | '/projetos/novo'
+    | '/financiamento'
+    | '/metas'
     | '/projetos'
     | '/projetos/$id/editar'
   id:
@@ -156,12 +156,12 @@ export interface FileRouteTypes {
     | '/_app'
     | '/_app/analise'
     | '/_app/dashboard'
-    | '/_app/financiamento'
-    | '/_app/metas'
     | '/_app/financiamento/novo'
     | '/_app/metas/nova'
     | '/_app/projetos/$id'
     | '/_app/projetos/novo'
+    | '/_app/financiamento/'
+    | '/_app/metas/'
     | '/_app/projetos/'
     | '/_app/projetos/$id/editar'
   fileRoutesById: FileRoutesById
@@ -187,20 +187,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_app/metas': {
-      id: '/_app/metas'
-      path: '/metas'
-      fullPath: '/metas'
-      preLoaderRoute: typeof AppMetasRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/financiamento': {
-      id: '/_app/financiamento'
-      path: '/financiamento'
-      fullPath: '/financiamento'
-      preLoaderRoute: typeof AppFinanciamentoRouteImport
-      parentRoute: typeof AppRoute
-    }
     '/_app/dashboard': {
       id: '/_app/dashboard'
       path: '/dashboard'
@@ -222,6 +208,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppProjetosIndexRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/metas/': {
+      id: '/_app/metas/'
+      path: '/metas'
+      fullPath: '/metas/'
+      preLoaderRoute: typeof AppMetasIndexRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/financiamento/': {
+      id: '/_app/financiamento/'
+      path: '/financiamento'
+      fullPath: '/financiamento/'
+      preLoaderRoute: typeof AppFinanciamentoIndexRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/_app/projetos/novo': {
       id: '/_app/projetos/novo'
       path: '/projetos/novo'
@@ -238,17 +238,17 @@ declare module '@tanstack/react-router' {
     }
     '/_app/metas/nova': {
       id: '/_app/metas/nova'
-      path: '/nova'
+      path: '/metas/nova'
       fullPath: '/metas/nova'
       preLoaderRoute: typeof AppMetasNovaRouteImport
-      parentRoute: typeof AppMetasRoute
+      parentRoute: typeof AppRoute
     }
     '/_app/financiamento/novo': {
       id: '/_app/financiamento/novo'
-      path: '/novo'
+      path: '/financiamento/novo'
       fullPath: '/financiamento/novo'
       preLoaderRoute: typeof AppFinanciamentoNovoRouteImport
-      parentRoute: typeof AppFinanciamentoRoute
+      parentRoute: typeof AppRoute
     }
     '/_app/projetos/$id/editar': {
       id: '/_app/projetos/$id/editar'
@@ -259,29 +259,6 @@ declare module '@tanstack/react-router' {
     }
   }
 }
-
-interface AppFinanciamentoRouteChildren {
-  AppFinanciamentoNovoRoute: typeof AppFinanciamentoNovoRoute
-}
-
-const AppFinanciamentoRouteChildren: AppFinanciamentoRouteChildren = {
-  AppFinanciamentoNovoRoute: AppFinanciamentoNovoRoute,
-}
-
-const AppFinanciamentoRouteWithChildren =
-  AppFinanciamentoRoute._addFileChildren(AppFinanciamentoRouteChildren)
-
-interface AppMetasRouteChildren {
-  AppMetasNovaRoute: typeof AppMetasNovaRoute
-}
-
-const AppMetasRouteChildren: AppMetasRouteChildren = {
-  AppMetasNovaRoute: AppMetasNovaRoute,
-}
-
-const AppMetasRouteWithChildren = AppMetasRoute._addFileChildren(
-  AppMetasRouteChildren,
-)
 
 interface AppProjetosIdRouteChildren {
   AppProjetosIdEditarRoute: typeof AppProjetosIdEditarRoute
@@ -298,20 +275,24 @@ const AppProjetosIdRouteWithChildren = AppProjetosIdRoute._addFileChildren(
 interface AppRouteChildren {
   AppAnaliseRoute: typeof AppAnaliseRoute
   AppDashboardRoute: typeof AppDashboardRoute
-  AppFinanciamentoRoute: typeof AppFinanciamentoRouteWithChildren
-  AppMetasRoute: typeof AppMetasRouteWithChildren
+  AppFinanciamentoNovoRoute: typeof AppFinanciamentoNovoRoute
+  AppMetasNovaRoute: typeof AppMetasNovaRoute
   AppProjetosIdRoute: typeof AppProjetosIdRouteWithChildren
   AppProjetosNovoRoute: typeof AppProjetosNovoRoute
+  AppFinanciamentoIndexRoute: typeof AppFinanciamentoIndexRoute
+  AppMetasIndexRoute: typeof AppMetasIndexRoute
   AppProjetosIndexRoute: typeof AppProjetosIndexRoute
 }
 
 const AppRouteChildren: AppRouteChildren = {
   AppAnaliseRoute: AppAnaliseRoute,
   AppDashboardRoute: AppDashboardRoute,
-  AppFinanciamentoRoute: AppFinanciamentoRouteWithChildren,
-  AppMetasRoute: AppMetasRouteWithChildren,
+  AppFinanciamentoNovoRoute: AppFinanciamentoNovoRoute,
+  AppMetasNovaRoute: AppMetasNovaRoute,
   AppProjetosIdRoute: AppProjetosIdRouteWithChildren,
   AppProjetosNovoRoute: AppProjetosNovoRoute,
+  AppFinanciamentoIndexRoute: AppFinanciamentoIndexRoute,
+  AppMetasIndexRoute: AppMetasIndexRoute,
   AppProjetosIndexRoute: AppProjetosIndexRoute,
 }
 
