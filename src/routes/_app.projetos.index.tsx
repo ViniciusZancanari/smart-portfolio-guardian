@@ -36,7 +36,7 @@ function ProjetosList() {
       if (status !== "todos" && p.status !== status) return false;
       if (pdi === "sim" && !p.pdi) return false;
       if (pdi === "nao" && p.pdi) return false;
-      if (q && !`${p.nome} ${p.id} ${p.area}`.toLowerCase().includes(q.toLowerCase())) return false;
+      if (q && !`${p.nome} ${p.id} ${p.codigo} ${p.area}`.toLowerCase().includes(q.toLowerCase())) return false;
       return true;
     });
   }, [q, status, pdi]);
@@ -100,7 +100,9 @@ function ProjetosList() {
           >
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="font-mono text-xs text-muted-foreground">{p.id}</span>
+                <span className="font-mono text-xs text-muted-foreground">{p.codigo}</span>
+                {p.prioridade && <Badge className="bg-primary/15 text-primary hover:bg-primary/20 text-[10px]">Prioritário</Badge>}
+                {p.propriedadeIntelectual && <Badge variant="outline" className="text-[10px]">PI</Badge>}
                 <Badge variant="secondary" className="text-[10px]">{statusLabel[p.status]}</Badge>
                 {p.pdi && <Badge className="bg-info/15 text-info hover:bg-info/20 text-[10px]">PD&amp;I</Badge>}
                 {p.leiDoBem === "elegivel" && <Badge className="bg-success/15 text-success hover:bg-success/20 text-[10px]">Lei do Bem</Badge>}

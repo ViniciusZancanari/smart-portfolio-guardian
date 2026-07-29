@@ -43,6 +43,9 @@ function EditarProjeto() {
   const navigate = useNavigate();
   const { id } = Route.useParams();
 
+  const [codigo, setCodigo] = useState(p.codigo);
+  const [propIntel, setPropIntel] = useState<string>(p.propriedadeIntelectual ? "sim" : "nao");
+  const [prioridade, setPrioridade] = useState<string>(p.prioridade ? "sim" : "nao");
   const [nome, setNome] = useState(p.nome);
   const [descricao, setDescricao] = useState(p.descricao);
   const [area, setArea] = useState(p.area);
@@ -100,7 +103,11 @@ function EditarProjeto() {
             <CardTitle className="text-base">Identificação</CardTitle>
           </CardHeader>
           <CardContent className="grid gap-4 md:grid-cols-2">
-            <div className="space-y-1.5 md:col-span-2">
+            <div className="space-y-1.5">
+              <Label htmlFor="codigo">Código do projeto <span className="text-destructive">*</span></Label>
+              <Input id="codigo" required value={codigo} onChange={(e) => setCodigo(e.target.value)} />
+            </div>
+            <div className="space-y-1.5">
               <Label htmlFor="nome">Nome do projeto <span className="text-destructive">*</span></Label>
               <Input id="nome" required value={nome} onChange={(e) => setNome(e.target.value)} />
             </div>
@@ -153,6 +160,26 @@ function EditarProjeto() {
                   <SelectItem value="elegivel">Elegível</SelectItem>
                   <SelectItem value="parcial">Parcial</SelectItem>
                   <SelectItem value="nao">Não elegível</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+            <div className="space-y-1.5">
+              <Label>Gera propriedade intelectual?</Label>
+              <Select value={propIntel} onValueChange={setPropIntel}>
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="sim">Sim</SelectItem>
+                  <SelectItem value="nao">Não</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+            <div className="space-y-1.5">
+              <Label>Prioridade para a empresa?</Label>
+              <Select value={prioridade} onValueChange={setPrioridade}>
+                <SelectTrigger><SelectValue /></SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="sim">Sim</SelectItem>
+                  <SelectItem value="nao">Não</SelectItem>
                 </SelectContent>
               </Select>
             </div>

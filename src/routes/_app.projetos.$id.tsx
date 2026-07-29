@@ -168,6 +168,9 @@ function ProjetoDetalhe() {
                 <Info label="Responsável institucional" value={p.responsavelInstitucional} />
                 <Info label="Área" value={p.area} />
                 <Info label="Conta contábil" value={p.contaContabil} />
+                <Info label="Código do projeto" value={p.codigo} />
+                <Info label="Propriedade intelectual" value={p.propriedadeIntelectual ? "Sim" : "Não"} />
+                <Info label="Prioridade para a empresa" value={p.prioridade ? "Sim" : "Não"} />
                 <Info label="Ganho mensal" value={formatBRL(p.ganhoMensal)} />
                 <Info label="Atualizado em" value={p.atualizadoEm} />
               </div>
