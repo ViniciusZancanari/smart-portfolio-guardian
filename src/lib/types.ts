@@ -455,7 +455,7 @@ export function computeProjectScore(input: {
   if (input.hasEsgGoal) score += PROJECT_SCORE_ESG_GOAL_POINTS;
   if (input.hasCompanyGoal) score += PROJECT_SCORE_COMPANY_GOAL_POINTS;
   if (input.pdi) score += 15;
-  if (input.propriedadeIntelectual) score += 10;
+  if (input.propriedadeIntelectual) score += 13;
   if (input.prioridade) score += 12;
   if (input.leiDoBem === "elegivel") score += 12;
   else if (input.leiDoBem === "parcial") score += 6;
