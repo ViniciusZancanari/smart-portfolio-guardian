@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, useNavigate, useRouter } from "@tanstack/react-router";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -14,7 +14,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { projects, statusLabel, type ProjectStatus } from "@/lib/mock-data";
+import { getProjectBundleFn, updateProjectFn } from "@/lib/portfolio.functions";
+import { statusLabel, type LeiDoBemStatus, type ProjectStatus } from "@/lib/types";
 import { ArrowLeft, Save, X } from "lucide-react";
 import { toast } from "sonner";
 
@@ -22,10 +23,10 @@ export const Route = createFileRoute("/_app/projetos/$id/editar")({
   head: ({ params }) => ({
     meta: [{ title: `Editar ${params.id} · Gestão de Portfólio Inteligente` }],
   }),
-  loader: ({ params }) => {
-    const project = projects.find((p) => p.id === params.id);
-    if (!project) throw notFound();
-    return { project };
+  loader: async ({ params }: { params: { id: string } }) => {
+    const bundle = await getProjectBundleFn({ data: params.id });
+    if (!bundle) throw notFound();
+    return { project: bundle.project };
   },
   notFoundComponent: () => (
     <div className="p-12 text-center">
@@ -41,7 +42,9 @@ export const Route = createFileRoute("/_app/projetos/$id/editar")({
 function EditarProjeto() {
   const { project: p } = Route.useLoaderData();
   const navigate = useNavigate();
+  const router = useRouter();
   const { id } = Route.useParams();
+  const [saving, setSaving] = useState(false);
 
   const [codigo, setCodigo] = useState(p.codigo);
   const [propIntel, setPropIntel] = useState<string>(p.propriedadeIntelectual ? "sim" : "nao");
@@ -51,17 +54,15 @@ function EditarProjeto() {
   const [area, setArea] = useState(p.area);
   const [conta, setConta] = useState(p.contaContabil);
   const [status, setStatus] = useState<ProjectStatus>(p.status);
-  const [leiDoBem, setLeiDoBem] = useState<string>(p.leiDoBem);
+  const [leiDoBem, setLeiDoBem] = useState<LeiDoBemStatus>(p.leiDoBem);
   const [pdi, setPdi] = useState<string>(p.pdi ? "sim" : "nao");
   const [rt, setRt] = useState(p.responsavelTecnico);
   const [ri, setRi] = useState(p.responsavelInstitucional);
+  const [parceiros, setParceiros] = useState(p.parceiros ?? "");
   const [progresso, setProgresso] = useState<number>(p.progresso);
   const [custo, setCusto] = useState<number>(p.custoTotal);
   const [ganho, setGanho] = useState<number>(p.ganhoMensal);
   const [payback, setPayback] = useState<number>(p.paybackMeses);
-  const [ambiental, setAmbiental] = useState<number>(p.esg.ambiental);
-  const [social, setSocial] = useState<number>(p.esg.social);
-  const [governanca, setGovernanca] = useState<number>(p.esg.governanca);
   const [keywords, setKeywords] = useState<string[]>(p.palavrasChave);
   const [kwInput, setKwInput] = useState("");
 
@@ -71,10 +72,41 @@ function EditarProjeto() {
     setKwInput("");
   }
 
-  function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault();
-    toast.success("Projeto atualizado com sucesso");
-    navigate({ to: "/projetos/$id", params: { id } });
+    setSaving(true);
+    try {
+      await updateProjectFn({
+        data: {
+          id,
+          codigo,
+          nome,
+          descricao,
+          area,
+          contaContabil: conta,
+          status,
+          pdi: pdi === "sim",
+          leiDoBem,
+          propriedadeIntelectual: propIntel === "sim",
+          prioridade: prioridade === "sim",
+          palavrasChave: keywords,
+          responsavelTecnico: rt,
+          responsavelInstitucional: ri,
+          parceiros,
+          progresso,
+          paybackMeses: payback,
+          custoTotal: custo,
+          ganhoMensal: ganho,
+        },
+      });
+      await router.invalidate();
+      toast.success("Projeto atualizado com sucesso");
+      navigate({ to: "/projetos/$id", params: { id } });
+    } catch {
+      toast.error("Erro ao atualizar projeto");
+    } finally {
+      setSaving(false);
+    }
   }
 
   return (
@@ -90,8 +122,8 @@ function EditarProjeto() {
                 Cancelar
               </Link>
             </Button>
-            <Button form="editar-projeto" type="submit" className="bg-primary-gradient shadow-elevated">
-              <Save className="mr-1 h-4 w-4" /> Salvar alterações
+            <Button form="editar-projeto" type="submit" disabled={saving} className="bg-primary-gradient shadow-elevated">
+              <Save className="mr-1 h-4 w-4" /> {saving ? "Salvando..." : "Salvar alterações"}
             </Button>
           </>
         }
@@ -154,9 +186,10 @@ function EditarProjeto() {
             </div>
             <div className="space-y-1.5">
               <Label>Elegibilidade Lei do Bem</Label>
-              <Select value={leiDoBem} onValueChange={setLeiDoBem}>
+              <Select value={leiDoBem} onValueChange={(v) => setLeiDoBem(v as LeiDoBemStatus)}>
                 <SelectTrigger><SelectValue /></SelectTrigger>
                 <SelectContent>
+                  <SelectItem value="avaliar">A avaliar por IA</SelectItem>
                   <SelectItem value="elegivel">Elegível</SelectItem>
                   <SelectItem value="parcial">Parcial</SelectItem>
                   <SelectItem value="nao">Não elegível</SelectItem>
@@ -221,6 +254,10 @@ function EditarProjeto() {
               <Label htmlFor="ri">Responsável institucional <span className="text-destructive">*</span></Label>
               <Input id="ri" required value={ri} onChange={(e) => setRi(e.target.value)} />
             </div>
+            <div className="space-y-1.5 md:col-span-2">
+              <Label htmlFor="parc">Parceiros externos</Label>
+              <Input id="parc" value={parceiros} onChange={(e) => setParceiros(e.target.value)} />
+            </div>
           </CardContent>
         </Card>
 
@@ -244,26 +281,6 @@ function EditarProjeto() {
             <div className="space-y-1.5">
               <Label htmlFor="ganho">Ganho mensal (R$)</Label>
               <Input id="ganho" type="number" min={0} value={ganho} onChange={(e) => setGanho(Number(e.target.value))} />
-            </div>
-          </CardContent>
-        </Card>
-
-        <Card className="border-border/60 shadow-card">
-          <CardHeader>
-            <CardTitle className="text-base">Aderência ESG</CardTitle>
-          </CardHeader>
-          <CardContent className="grid gap-4 md:grid-cols-3">
-            <div className="space-y-1.5">
-              <Label htmlFor="amb">Ambiental (0-100)</Label>
-              <Input id="amb" type="number" min={0} max={100} value={ambiental} onChange={(e) => setAmbiental(Number(e.target.value))} />
-            </div>
-            <div className="space-y-1.5">
-              <Label htmlFor="soc">Social (0-100)</Label>
-              <Input id="soc" type="number" min={0} max={100} value={social} onChange={(e) => setSocial(Number(e.target.value))} />
-            </div>
-            <div className="space-y-1.5">
-              <Label htmlFor="gov">Governança (0-100)</Label>
-              <Input id="gov" type="number" min={0} max={100} value={governanca} onChange={(e) => setGovernanca(Number(e.target.value))} />
             </div>
           </CardContent>
         </Card>

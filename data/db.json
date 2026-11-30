@@ -1,0 +1,2323 @@
+{
+  "projects": [
+    {
+      "id": "PRJ-007",
+      "codigo": "01",
+      "nome": "DATA CENTER",
+      "descricao": "Construção de um data center na Bahia para IA",
+      "area": "Infraestrutura",
+      "responsavelTecnico": "Eng. Iago",
+      "responsavelInstitucional": "Eng. Iago",
+      "parceiros": "",
+      "status": "aprovado",
+      "periodicidade": "trimestral",
+      "contaContabil": "CDASD123",
+      "score": 54,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": true,
+      "leiDoBem": "avaliar",
+      "progresso": 0,
+      "paybackMeses": 20,
+      "custoTotal": 500000,
+      "ganhoMensal": 25000,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 0,
+        "social": 0,
+        "governanca": 0
+      },
+      "metas": [],
+      "fomentos": [],
+      "dataInicio": "2026-11-27",
+      "previsaoFim": "2027-11-27",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "Infraestrutura"
+      ]
+    },
+    {
+      "id": "PRJ-006",
+      "codigo": "PDI-2025-006",
+      "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+      "descricao": "Desenvolvimento de arquitetura privada de Recuperação Aumentada por Geração (GraphRAG) executada on-premise para consulta semântica e cruzamento de normas técnicas, FMEAs, desenhos CAD e relatórios históricos de falha.",
+      "area": "Tecnologia da Informação e IA",
+      "responsavelTecnico": "Dr. André Luiz Vasconcelos",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "Sem parceria",
+      "status": "aprovado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 47,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 540800,
+      "ganhoMensal": 9194,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [],
+      "dataInicio": "2025-06-01",
+      "previsaoFim": "2026-05-31",
+      "atualizadoEm": "2026-11-28",
+      "palavrasChave": [
+        "IA generativa",
+        "GraphRAG",
+        "LLM on-premise",
+        "gestão do conhecimento",
+        "ontologia"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "6",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "andre.vasconcelos@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Desenvolvimento de arquitetura privada de Recuperação Aumentada por Geração (GraphRAG) executada on-premise para consulta semântica e cruzamento de normas técnicas, FMEAs, desenhos CAD e relatórios históricos de falha.",
+        "elementoInovador": "Pipeline multimodal de extração estruturada de tabelas técnicas, diagramas esquemáticos e tolerâncias geométricas (GD&T) integrado a um grafo de conhecimento com citações rastreáveis.",
+        "solucaoAnterior": "Busca textual simples por palavras-chave em repositórios dispersos de arquivos PDF e planilhas, dependente do conhecimento tácito de engenheiros seniores.",
+        "detalhesTecnicos": "Modelos Llama-3-70B quantizados em servidor GPU local, parsers multimodais de layout de documentos, banco vetorial Qdrant, banco de grafos Neo4j e avaliação automatizada de fidelidade.",
+        "desafioPrincipal": "Evitar alucinações em especificações críticas de engenharia e interpretar corretamente símbolos técnicos e tabelas complexas presentes em documentos legados digitalizados.",
+        "solucaoProposta": "Adoção de arquitetura híbrida GraphRAG com verificação cruzada determinística de valores numéricos e bloqueio de resposta quando a confiança semântica for inferior ao limiar estabelecido.",
+        "atividadesAntesAnoBase": "Nenhuma; projeto iniciado em junho de 2025.",
+        "atividadesNoAnoBase": "Curadoria do acervo técnico, desenvolvimento do pipeline de ingestão multimodal, construção da ontologia de engenharia no Neo4j e testes alfa com 40 engenheiros de produto.",
+        "atividadesProximosAnos": "Integração com sistema PLM (Product Lifecycle Management) e suporte à geração automatizada de rascunhos de DFMEA.",
+        "resultadosEconomicos": "Redução de 42% no tempo de pesquisa normativa e prevenção de retrabalhos recorrentes em novos desenvolvimentos de produto.",
+        "resultadosInovacao": "Plataforma proprietária de gestão do conhecimento técnico seguro (air-gapped) sem exposição de propriedade intelectual a APIs externas.",
+        "observacoes": "Forte impacto transversal nas equipes de P&D e Engenharia de Produto.",
+        "justificativa": "A extração confiável de informações técnicas multimodais e a eliminação de alucinações em domínio industrial restrito demandaram arquitetura própria de indexação e validação.",
+        "dataEntrevista1Tri": "",
+        "tentativas1Tri": "0",
+        "dataEntrevista2Tri": "",
+        "tentativas2Tri": "0",
+        "dataEntrevista3Tri": "2025-10-17",
+        "tentativas3Tri": "1",
+        "dataEntrevista4Tri": "2026-01-24",
+        "tentativas4Tri": "1",
+        "statusEntrevista1Tri": "Não iniciado",
+        "statusEntrevista2Tri": "Não iniciado",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Alto",
+        "potencial1Tri": "",
+        "potencial2Tri": "",
+        "potencial3Tri": "Alto",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Desenvolvimento Experimental",
+        "tipoInovacao": "Processo",
+        "grauInovacao": "Novo para a empresa",
+        "trlInicial": "2",
+        "trlFinal": "5",
+        "justificativaTrl": "Iniciou na definição arquitetural do pipeline GraphRAG (TRL 2) e alcançou validação funcional com usuários reais em ambiente controlado (TRL 5).",
+        "amplitudeInovacao": "Empresa",
+        "faseProjeto": "Em andamento",
+        "tecnicoAbgiResponsavel": "Camila Vasconcelos",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 540800,
+        "beneficioLiquido": 110323.2,
+        "agrupamento": "",
+        "adicionarTextoAgrupamento": "",
+        "subgrupoAgrupamento": ""
+      }
+    },
+    {
+      "id": "PRJ-005",
+      "codigo": "PDI-2025-005",
+      "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+      "descricao": "Desenvolvimento de sistema de localização em tempo real (RTLS) de alta precisão (< 15 cm) para empilhadeiras, AGVs e contêineres em ambiente fabril metálico utilizando Ultra-Wideband (UWB).",
+      "area": "Logística e Automação",
+      "responsavelTecnico": "Eng. Juliana Martins Rocha",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "Sem parceria",
+      "status": "aprovado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 27,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 389200,
+      "ganhoMensal": 6616,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [],
+      "dataInicio": "2025-05-01",
+      "previsaoFim": "2026-04-30",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "UWB",
+        "RTLS",
+        "localização indoor",
+        "fusão sensorial",
+        "logística 4.0"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "5",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "juliana.rocha@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Desenvolvimento de sistema de localização em tempo real (RTLS) de alta precisão (< 15 cm) para empilhadeiras, AGVs e contêineres em ambiente fabril metálico utilizando Ultra-Wideband (UWB).",
+        "elementoInovador": "Algoritmo de mitigação de multipercurso (NLOS) baseado em filtro de Kalman estendido e fusão com unidades de medição inercial (IMU) para ambientes com alta densidade de estruturas metálicas.",
+        "solucaoAnterior": "Apontamento manual via leitura de código de barras em docas e corredores, sem visibilidade contínua da movimentação interna.",
+        "detalhesTecnicos": "Transceptores DW3000 (IEEE 802.15.4z), âncoras sincronizadas via TDoA (Time Difference of Arrival), IMU de 6 eixos e motor de regras espaciais em Rust.",
+        "desafioPrincipal": "Eliminar erros severos de reflexão e bloqueio de sinal causados por estantes metálicas e pontes rolantes em movimento.",
+        "solucaoProposta": "Classificação em tempo real da qualidade do canal de rádio (CIR - Channel Impulse Response) para ponderar dinamicamente as medições UWB no filtro de fusão sensorial.",
+        "atividadesAntesAnoBase": "Nenhuma; projeto concebido e iniciado em maio de 2025.",
+        "atividadesNoAnoBase": "Desenvolvimento do firmware das tags e âncoras, implementação do algoritmo de mitigação NLOS, testes de acurácia em corredor piloto e integração com WMS.",
+        "atividadesProximosAnos": "Cobertura total do galpão logístico e integração com sistema anticolisão para pedestres e empilhadeiras.",
+        "resultadosEconomicos": "Redução de 27% no tempo de ciclo de abastecimento de linha e eliminação de perdas de inventário em trânsito.",
+        "resultadosInovacao": "Hardware e firmware proprietários de localização indoor resiliente a interferências metálicas.",
+        "observacoes": "Acompanhamento iniciado no 2º trimestre devido à data de abertura do projeto.",
+        "justificativa": "Soluções comerciais de UWB sofrem degradação severa em ambientes metalmecânicos, exigindo P&D específico em processamento de sinais e fusão inercial.",
+        "dataEntrevista1Tri": "",
+        "tentativas1Tri": "0",
+        "dataEntrevista2Tri": "2025-07-22",
+        "tentativas2Tri": "1",
+        "dataEntrevista3Tri": "2025-10-16",
+        "tentativas3Tri": "1",
+        "dataEntrevista4Tri": "2026-01-23",
+        "tentativas4Tri": "2",
+        "statusEntrevista1Tri": "Não iniciado",
+        "statusEntrevista2Tri": "Concluída",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Médio",
+        "potencial1Tri": "",
+        "potencial2Tri": "Médio",
+        "potencial3Tri": "Médio",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Desenvolvimento Experimental",
+        "tipoInovacao": "Processo",
+        "grauInovacao": "Novo para a empresa",
+        "trlInicial": "3",
+        "trlFinal": "5",
+        "justificativaTrl": "Evoluiu de testes de bancada dos módulos transceptores (TRL 3) para validação de precisão em área logística piloto (TRL 5).",
+        "amplitudeInovacao": "Empresa",
+        "faseProjeto": "Em andamento",
+        "tecnicoAbgiResponsavel": "Lucas Almeida",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 389200,
+        "beneficioLiquido": 79396.8,
+        "agrupamento": "",
+        "adicionarTextoAgrupamento": "",
+        "subgrupoAgrupamento": ""
+      }
+    },
+    {
+      "id": "PRJ-004",
+      "codigo": "PDI-2025-004",
+      "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+      "descricao": "Desenvolvimento de controlador preditivo baseado em modelo (MPC) e aprendizado por reforço para ajuste dinâmico de zonas de aquecimento em fornos contínuos de têmpera e revenimento.",
+      "area": "Eficiência Energética",
+      "responsavelTecnico": "Eng. Thiago Henrique Barros",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "Sem parceria",
+      "status": "encerrado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 27,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 498750,
+      "ganhoMensal": 8479,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [
+        "Agrupamento 101"
+      ],
+      "dataInicio": "2025-02-10",
+      "previsaoFim": "2025-11-30",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "eficiência energética",
+        "controle preditivo",
+        "reinforcement learning",
+        "tratamento térmico",
+        "descarbonização"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "4",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "thiago.barros@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Desenvolvimento de controlador preditivo baseado em modelo (MPC) e aprendizado por reforço para ajuste dinâmico de zonas de aquecimento em fornos contínuos de têmpera e revenimento.",
+        "elementoInovador": "Controle multivariável adaptativo que antecipa variações de massa térmica do lote em trânsito e preços horários de energia/gás natural para minimizar o consumo específico sem comprometer a dureza metalúrgica.",
+        "solucaoAnterior": "Malhas PID convencionais independentes por zona com setpoints estáticos definidos manualmente pelo operador.",
+        "detalhesTecnicos": "Simulação fluidodinâmica computacional (CFD) das zonas térmicas, agentes de Reinforcement Learning (PPO) treinados em simulador termodinâmico e integração via Modbus TCP.",
+        "desafioPrincipal": "Garantir a estabilidade térmica e o perfil metalúrgico exigido (dureza Rockwell C) diante de interrupções intermitentes na alimentação de peças.",
+        "solucaoProposta": "Criação de um observador de estado térmico em tempo real acoplado a restrições rígidas de segurança (Safe RL) que impedem desvios fora da janela metalúrgica.",
+        "atividadesAntesAnoBase": "Levantamento de balanço energético histórico dos fornos e auditoria de instrumentação térmica.",
+        "atividadesNoAnoBase": "Modelagem CFD do forno, desenvolvimento do ambiente de simulação térmica, treinamento do controlador Safe RL, testes em malha fechada e validação metalúrgica dos lotes tratados.",
+        "atividadesProximosAnos": "Projeto finalizado; replicação prevista para outras unidades do grupo fora do escopo de P&D.",
+        "resultadosEconomicos": "Economia comprovada de 11,4% no consumo de gás natural e 8,2% em energia elétrica nos fornos piloto.",
+        "resultadosInovacao": "Novo algoritmo de controle térmico inteligente incorporado aos ativos intangíveis da companhia.",
+        "observacoes": "Excelente aderência aos critérios de P&D experimental com métricas claras de antes e depois.",
+        "justificativa": "A substituição de malhas PID estáticas por controle preditivo adaptativo em processos térmicos não lineares envolveu extensa modelagem matemática e experimentação.",
+        "dataEntrevista1Tri": "2025-04-12",
+        "tentativas1Tri": "1",
+        "dataEntrevista2Tri": "2025-07-16",
+        "tentativas2Tri": "1",
+        "dataEntrevista3Tri": "2025-10-10",
+        "tentativas3Tri": "1",
+        "dataEntrevista4Tri": "2026-01-20",
+        "tentativas4Tri": "1",
+        "statusEntrevista1Tri": "Concluída",
+        "statusEntrevista2Tri": "Concluída",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Alto",
+        "potencial1Tri": "Alto",
+        "potencial2Tri": "Alto",
+        "potencial3Tri": "Alto",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Desenvolvimento Experimental",
+        "tipoInovacao": "Processo",
+        "grauInovacao": "Novo para a empresa",
+        "trlInicial": "3",
+        "trlFinal": "7",
+        "justificativaTrl": "Evoluiu da validação experimental do modelo térmico em laboratório (TRL 3) até a operação comprovada do controlador em forno produtivo (TRL 7).",
+        "amplitudeInovacao": "Empresa",
+        "faseProjeto": "Concluído",
+        "tecnicoAbgiResponsavel": "Camila Vasconcelos",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 498750,
+        "beneficioLiquido": 101745,
+        "agrupamento": "101",
+        "adicionarTextoAgrupamento": "Subsistema de otimização energética em tempo real integrado à camada de supervisão industrial.",
+        "subgrupoAgrupamento": "2"
+      }
+    },
+    {
+      "id": "PRJ-003",
+      "codigo": "PDI-2025-003",
+      "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+      "descricao": "Criação de um gêmeo digital multifísico acoplado a modelos de aprendizado de máquina para predição de falhas em válvulas proporcionais e bombas hidráulicas de prensas de 1.200 toneladas.",
+      "area": "Indústria 4.0 e IoT",
+      "responsavelTecnico": "Me. Rafael Augusto Silveira",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "Sem parceria",
+      "status": "aprovado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 27,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 632400,
+      "ganhoMensal": 10751,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [
+        "Agrupamento 101"
+      ],
+      "dataInicio": "2025-03-01",
+      "previsaoFim": "2026-09-30",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "gêmeo digital",
+        "manutenção preditiva",
+        "PINN",
+        "IoT industrial",
+        "prensas hidráulicas"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "3",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "rafael.silveira@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Criação de um gêmeo digital multifísico acoplado a modelos de aprendizado de máquina para predição de falhas em válvulas proporcionais e bombas hidráulicas de prensas de 1.200 toneladas.",
+        "elementoInovador": "Modelo híbrido Physics-Informed Neural Network (PINN) que combina equações de dinâmica de fluidos com dados de vibração e pressão em alta frequência para estimar a Vida Útil Remanescente (RUL).",
+        "solucaoAnterior": "Manutenção preventiva baseada exclusivamente em horímetro fixo e inspeções termográficas trimestrais.",
+        "detalhesTecnicos": "Acelerômetros piezoelétricos triaxiais (25,6 kHz), transdutores de pressão dinâmica, gateway IoT com protocolo MQTT Sparkplug B, banco de séries temporais TimescaleDB e modelos PINN em PyTorch.",
+        "desafioPrincipal": "Modelar o comportamento não linear do fluido hidráulico sob variações bruscas de temperatura e carga cíclica sem interromper a operação produtiva.",
+        "solucaoProposta": "Implementação de arquiteturas PINN restritas pelas leis de conservação de massa e energia, permitindo treinamento robusto com baixa quantidade de eventos históricos de falha.",
+        "atividadesAntesAnoBase": "Nenhuma atividade realizada anteriormente; projeto iniciado no primeiro trimestre de 2025.",
+        "atividadesNoAnoBase": "Instrumentação de duas prensas piloto, desenvolvimento da arquitetura de ingestão de dados em alta frequência, modelagem física do circuito hidráulico e treinamento inicial das redes PINN.",
+        "atividadesProximosAnos": "Calibração fina dos algoritmos de RUL, implantação de interface de alerta preditivo para equipes de manutenção e escala para seis prensas adicionais.",
+        "resultadosEconomicos": "Redução prevista de 55% nas paradas não programadas e aumento de 18% na disponibilidade global dos equipamentos (OEE).",
+        "resultadosInovacao": "Desenvolvimento de metodologia proprietária de Gêmeos Digitais híbridos aplicável a máquinas pesadas.",
+        "observacoes": "Projeto estruturado em módulos para futura integração com o sistema de visão computacional.",
+        "justificativa": "A combinação de modelagem física de sistemas hidráulicos complexos com redes neurais informadas pela física constitui desafio científico e tecnológico de fronteira.",
+        "dataEntrevista1Tri": "2025-04-15",
+        "tentativas1Tri": "1",
+        "dataEntrevista2Tri": "2025-07-18",
+        "tentativas2Tri": "2",
+        "dataEntrevista3Tri": "2025-10-14",
+        "tentativas3Tri": "1",
+        "dataEntrevista4Tri": "2026-01-22",
+        "tentativas4Tri": "1",
+        "statusEntrevista1Tri": "Concluída",
+        "statusEntrevista2Tri": "Concluída",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Alto",
+        "potencial1Tri": "Médio",
+        "potencial2Tri": "Alto",
+        "potencial3Tri": "Alto",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Desenvolvimento Experimental",
+        "tipoInovacao": "Processo",
+        "grauInovacao": "Novo para a empresa e setor nacional",
+        "trlInicial": "2",
+        "trlFinal": "5",
+        "justificativaTrl": "Iniciou na formulação do conceito físico-matemático (TRL 2) e atingiu a validação dos componentes e modelos integrados em ambiente relevante (TRL 5).",
+        "amplitudeInovacao": "Nacional",
+        "faseProjeto": "Em andamento",
+        "tecnicoAbgiResponsavel": "Camila Vasconcelos",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 632400,
+        "beneficioLiquido": 129009.6,
+        "agrupamento": "101",
+        "adicionarTextoAgrupamento": "Módulo de monitoramento preditivo de ativos críticos integrado à arquitetura de fábrica inteligente.",
+        "subgrupoAgrupamento": "1"
+      }
+    },
+    {
+      "id": "PRJ-002",
+      "codigo": "PDI-2025-002",
+      "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+      "descricao": "Pesquisa e desenvolvimento de um novo composto polimérico biodegradável à base de PLA/PBAT reforçado com fibras de sisal quimicamente tratadas para injeção de peças técnicas internas.",
+      "area": "Engenharia de Materiais",
+      "responsavelTecnico": "Dra. Patrícia Helena Nogueira",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "ICT / Embrapii",
+      "status": "encerrado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 27,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 1120500,
+      "ganhoMensal": 19049,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [],
+      "dataInicio": "2024-08-01",
+      "previsaoFim": "2025-12-20",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "biopolímeros",
+        "fibras naturais",
+        "sisal",
+        "sustentabilidade",
+        "extrusão reativa",
+        "novos materiais"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "2",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "patricia.nogueira@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Pesquisa e desenvolvimento de um novo composto polimérico biodegradável à base de PLA/PBAT reforçado com fibras de sisal quimicamente tratadas para injeção de peças técnicas internas.",
+        "elementoInovador": "Processo inédito de mercerização e silanização em etapa única das fibras naturais que aumenta em 45% a adesão interfacial matriz-fibra e eleva a temperatura de deflexão térmica (HDT) acima de 95 °C.",
+        "solucaoAnterior": "Utilização exclusiva de polipropileno virgem com carga mineral (talco), de origem fóssil e maior densidade.",
+        "detalhesTecnicos": "Extrusão reativa em dupla rosca corrotante, ensaios mecânicos de tração e impacto Izod (ASTM D256), análise termogravimétrica (TGA), calorimetria exploratória diferencial (DSC) e moldagem por injeção.",
+        "desafioPrincipal": "Controlar a higroscopicidade das fibras vegetais e evitar a degradação térmica da celulose durante o processamento em extrusora a 190 °C.",
+        "solucaoProposta": "Desenvolvimento de sistema de secagem a vácuo integrado à alimentação lateral da extrusora e adição de agentes compatibilizantes enxertados com anidrido maleico.",
+        "atividadesAntesAnoBase": "Seleção de fornecedores de fibra de sisal, caracterização físico-química das matérias-primas e primeiros testes de formulação em microextrusora.",
+        "atividadesNoAnoBase": "Otimização dos parâmetros de extrusão em escala piloto, ensaios de envelhecimento acelerado, moldagem de lotes piloto e homologação dimensional e mecânica das peças.",
+        "atividadesProximosAnos": "Projeto concluído no ano-base; prevista transferência tecnológica para a planta fabril no próximo ciclo.",
+        "resultadosEconomicos": "Redução de 14% no peso final dos componentes e diminuição da dependência de resinas petroquímicas importadas.",
+        "resultadosInovacao": "Depósito de pedido de patente de invenção junto ao INPI e publicação de artigo técnico em congresso de polímeros.",
+        "observacoes": "Projeto elegível ao incentivo adicional de patente concedida/depositada.",
+        "justificativa": "A compatibilização entre matrizes biodegradáveis e fibras lignocelulósicas sem perda de propriedades mecânicas representa uma barreira técnica significativa superada via experimentação sistemática.",
+        "dataEntrevista1Tri": "2025-04-11",
+        "tentativas1Tri": "1",
+        "dataEntrevista2Tri": "2025-07-15",
+        "tentativas2Tri": "1",
+        "dataEntrevista3Tri": "2025-10-09",
+        "tentativas3Tri": "1",
+        "dataEntrevista4Tri": "2026-01-21",
+        "tentativas4Tri": "1",
+        "statusEntrevista1Tri": "Concluída",
+        "statusEntrevista2Tri": "Concluída",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Alto",
+        "potencial1Tri": "Alto",
+        "potencial2Tri": "Alto",
+        "potencial3Tri": "Alto",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Pesquisa Aplicada",
+        "tipoInovacao": "Produto",
+        "grauInovacao": "Novo para o mercado mundial",
+        "trlInicial": "2",
+        "trlFinal": "7",
+        "justificativaTrl": "Partiu da formulação conceitual e caracterização básica em 2024 (TRL 2) e atingiu a validação de protótipo em ambiente operacional real ao final de 2025 (TRL 7).",
+        "amplitudeInovacao": "Mundial",
+        "faseProjeto": "Concluído",
+        "tecnicoAbgiResponsavel": "Lucas Almeida",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 1120500,
+        "beneficioLiquido": 228582,
+        "agrupamento": "",
+        "adicionarTextoAgrupamento": "",
+        "subgrupoAgrupamento": ""
+      }
+    },
+    {
+      "id": "PRJ-001",
+      "codigo": "PDI-2025-001",
+      "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+      "descricao": "Desenvolvimento de um sistema embarcado de visão computacional de alta velocidade baseado em redes neurais convolucionais otimizadas para detecção de microfissuras e defeitos superficiais em linhas de estampagem automotiva em tempo real.",
+      "area": "Automação e Inteligência Artificial",
+      "responsavelTecnico": "Eng. Carlos Eduardo Mendes",
+      "responsavelInstitucional": "Mariana Costa Ferreira",
+      "parceiros": "Universidade / ICT",
+      "status": "aprovado",
+      "periodicidade": "mensal",
+      "contaContabil": "3.1.02.000",
+      "score": 27,
+      "pdi": true,
+      "propriedadeIntelectual": false,
+      "prioridade": false,
+      "leiDoBem": "elegivel",
+      "progresso": 0,
+      "paybackMeses": 59,
+      "custoTotal": 845000,
+      "ganhoMensal": 14365,
+      "atrasado": false,
+      "esg": {
+        "ambiental": 70,
+        "social": 65,
+        "governanca": 75
+      },
+      "metas": [],
+      "fomentos": [],
+      "dataInicio": "2025-01-15",
+      "previsaoFim": "2026-06-30",
+      "atualizadoEm": "2026-11-27",
+      "palavrasChave": [
+        "visão computacional",
+        "inteligência artificial",
+        "edge computing",
+        "inspeção industrial",
+        "controle de qualidade"
+      ],
+      "leiDoBemDados": {
+        "idPlanilha": "",
+        "numeroSequencial": "1",
+        "anoBase": "2025",
+        "empresaBeneficiaria": "TechNova Indústria e Sistemas S.A.",
+        "responsavelFinanceiro": "Mariana Costa Ferreira",
+        "contatoResponsavelTecnico": "carlos.mendes@technova.com.br",
+        "contatoResponsavelFinanceiro": "mariana.ferreira@technova.com.br",
+        "oQueE": "Desenvolvimento de um sistema embarcado de visão computacional de alta velocidade baseado em redes neurais convolucionais otimizadas para detecção de microfissuras e defeitos superficiais em linhas de estampagem automotiva em tempo real.",
+        "elementoInovador": "Arquitetura híbrida de inferência em borda (Edge AI) com quantização adaptativa capaz de operar a 120 FPS com latência inferior a 8 ms sem necessidade de servidores em nuvem ou iluminação estruturada complexa.",
+        "solucaoAnterior": "Inspeção visual amostral realizada manualmente por operadores humanos ao final da linha ou sistemas ópticos tradicionais baseados em regras fixas com alta taxa de falsos positivos.",
+        "detalhesTecnicos": "Uso de câmeras industriais CMOS monocromáticas de 5 MP, aceleradores neurais Jetson Orin NX, modelos YOLOv8 customizados com aprendizado autossupervisionado e integração via protocolo OPC-UA com CLPs Siemens.",
+        "desafioPrincipal": "Superar a variabilidade de reflexão especular em superfícies metálicas recém-estampadas e a escassez de amostras reais de defeitos raros para treinamento supervisionado.",
+        "solucaoProposta": "Geração de dados sintéticos via renderização fisicamente baseada (PBR) combinada com algoritmos de detecção de anomalias não supervisionados (PatchCore) e calibração dinâmica de exposição.",
+        "atividadesAntesAnoBase": "Estudo de viabilidade técnica, levantamento bibliográfico sobre detecção de anomalias em superfícies metálicas e especificação de sensores ópticos.",
+        "atividadesNoAnoBase": "Coleta e rotulagem de dataset industrial, desenvolvimento do pipeline de dados sintéticos, treinamento e quantização dos modelos neurais, montagem do protótipo em bancada e testes piloto na linha 2.",
+        "atividadesProximosAnos": "Validação em ambiente fabril contínuo (24/7), expansão do modelo para novas famílias de peças e integração com o sistema MES corporativo.",
+        "resultadosEconomicos": "Redução estimada de 38% no índice de refugo e retrabalho na linha de estampagem, gerando economia anual projetada de R$ 1,45 milhão.",
+        "resultadosInovacao": "Domínio tecnológico em Edge AI industrial, registro de programa de computador no INPI e criação de plataforma reutilizável para outras plantas da empresa.",
+        "observacoes": "Projeto conduzido em parceria técnica com laboratório universitário para validação óptica.",
+        "justificativa": "O projeto apresenta elevado risco tecnológico devido à exigência de inferência em tempo real sob condições ópticas adversas, não havendo solução comercial pronta que atenda à velocidade da linha.",
+        "dataEntrevista1Tri": "2025-04-10",
+        "tentativas1Tri": "1",
+        "dataEntrevista2Tri": "2025-07-14",
+        "tentativas2Tri": "1",
+        "dataEntrevista3Tri": "2025-10-08",
+        "tentativas3Tri": "2",
+        "dataEntrevista4Tri": "2026-01-20",
+        "tentativas4Tri": "1",
+        "statusEntrevista1Tri": "Concluída",
+        "statusEntrevista2Tri": "Concluída",
+        "statusEntrevista3Tri": "Concluída",
+        "statusEntrevista4Tri": "Concluída",
+        "potencial": "Alto",
+        "potencial1Tri": "Alto",
+        "potencial2Tri": "Alto",
+        "potencial3Tri": "Alto",
+        "potencial4Tri": "Alto",
+        "atividadeInovativa": "Desenvolvimento Experimental",
+        "tipoInovacao": "Processo",
+        "grauInovacao": "Novo para o mercado nacional",
+        "trlInicial": "3",
+        "trlFinal": "6",
+        "justificativaTrl": "Iniciou em prova de conceito analítica e experimental em laboratório (TRL 3) e avançou até a demonstração de protótipo funcional em ambiente industrial relevante (TRL 6).",
+        "amplitudeInovacao": "Nacional",
+        "faseProjeto": "Em andamento",
+        "tecnicoAbgiResponsavel": "Lucas Almeida",
+        "financeiroAbgiResponsavel": "Fernanda Ribeiro",
+        "valorTotalDispendios": 845000,
+        "beneficioLiquido": 172380,
+        "agrupamento": "",
+        "adicionarTextoAgrupamento": "",
+        "subgrupoAgrupamento": ""
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "A1",
+      "projetoId": "PRJ-006",
+      "nome": "Kick Of",
+      "responsavel": "Marina",
+      "inicio": "2025-11-10",
+      "fim": "2025-11-10",
+      "status": "planejada"
+    }
+  ],
+  "esgGoals": [
+    {
+      "titulo": "Reduzir 30% de CO2",
+      "descricao": "Reduzir 30% de CO2",
+      "indicador": "tCO²",
+      "baseline": 0,
+      "alvo": 100,
+      "prazo": "2027-12",
+      "progresso": 0,
+      "projetosVinculados": [
+        "PRJ-007"
+      ],
+      "dimensao": "E",
+      "id": "M1"
+    }
+  ],
+  "companyGoals": [
+    {
+      "titulo": "Aumentar a receita proveniente de novos produtos e serviços inovadores em 25% até o encerramento do ciclo anual.",
+      "descricao": "Objetivo voltado à diversificação do portfólio e monetização de iniciativas de inovação. O escopo abrange produtos, soluções digitais e novos modelos de serviço lançados nos últimos 12 meses. A apuração será realizada mensalmente via DRE gerencial, comparando o faturamento líquido gerado pelas novas ofertas em relação à receita operacional bruta total da empresa.",
+      "indicador": "% de participação de novos produtos na receita bruta total",
+      "baseline": 0,
+      "alvo": 100,
+      "prazo": "2027-12",
+      "progresso": 0,
+      "projetosVinculados": [
+        "PRJ-006"
+      ],
+      "categoria": "Financeira",
+      "id": "C1"
+    }
+  ],
+  "fundings": [
+    {
+      "id": "F1",
+      "programa": "Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
+      "observacoes": "Objetivo: A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.As propostas de pesquisa para inovação devem obrigatoriamente ser submetidas na Fase 1 do PIPE, com as características especiais da presente Chamada. As atividades serão avaliadas anualmente por meio de Relatórios Científicos de progresso e poderão incluir visitas e entrevistas com os interessados.Destina-se ao início do desenvolvimento do projeto de pesquisa para inovação que represente um desafio tecnológico de interesse para a própria empresa, para um cliente ou para o mercado. São requisitos mínimos para a submissão de um projeto na Fase 1: existência de desafio tecnológico, equipe adequada e disponibilidade de infraestrutura para a execução do projeto. O projeto dever ter duração prevista de até 12 (doze) meses e ser executado em empresas no estado de São Paulo.\n\nObservação: O valor máximo de financiamento previsto por projeto para a presente Chamada é de R$ 500.000,00 (quinhentos mil reais), considerando os itens concedidos pela FAPESP, incluindo as Bolsas de Treinamento Técnico e as Bolsas de Pesquisa em Pequena Empresa, exceto Benefícios Complementares e Parcela para Custos de Infraestrutura Direta do Projeto.Para evitar a descontinuidade do projeto, a empresa poderá submeter a Fase 2 Indireta, a partir do 8º mês, conforme as regras vigentes no momento da submissão.Temas de InteressePara esta chamada, serão recebidas propostas em todas as áreas do conhecimento.Valor oferecido nesta ChamadaAté R$ 50.000.000,00 (cinquenta milhões de reais).",
+      "tipo": "Público",
+      "status": "Em análise",
+      "projetoId": "",
+      "valorAprovado": 0,
+      "contrapartida": 0,
+      "inicioVigencia": "2026-11-28",
+      "fimVigencia": "2027-01-26",
+      "vigencia": "2026-11 → 2027-01",
+      "detalhes": {
+        "organizacoesApoiadas": "Empresa",
+        "tipoApoio": "Não reembolsável ou Subvenção",
+        "valorMinimoApoiado": 500000,
+        "valorMaximoApoiado": 500000,
+        "trlMin": "Não especificado",
+        "trlMax": "Não especificado",
+        "tipoPrazo": "Dois prazos",
+        "dataLimite": "26 janeiro 2027",
+        "objetivo": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.As propostas de pesquisa para inovação devem obrigatoriamente ser submetidas na Fase 1 do PIPE, com as características especiais da presente Chamada. As atividades serão avaliadas anualmente por meio de Relatórios Científicos de progresso e poderão incluir visitas e entrevistas com os interessados.Destina-se ao início do desenvolvimento do projeto de pesquisa para inovação que represente um desafio tecnológico de interesse para a própria empresa, para um cliente ou para o mercado. São requisitos mínimos para a submissão de um projeto na Fase 1: existência de desafio tecnológico, equipe adequada e disponibilidade de infraestrutura para a execução do projeto. O projeto dever ter duração prevista de até 12 (doze) meses e ser executado em empresas no estado de São Paulo.",
+        "tecnologiasTendencia": [
+          "Tecnologias Digitais e em Nuvem"
+        ],
+        "paisesElegiveis": [
+          "Brasil"
+        ],
+        "regioesElegiveis": [
+          "São Paulo"
+        ],
+        "fonteArquivo": "funding-13396.pdf"
+      }
+    },
+    {
+      "id": "F2",
+      "programa": "Pesquisa Não Clínica e Clínica Estratégica para o SUS",
+      "observacoes": "Objetivo: Esta Seleção Pública objetiva conceder recursos não-reembolsáveis para apoiar projetos voltados ao fortalecimento da capacidade nacional de pesquisa não clínica e clínica necessárias ao desenvolvimento de tecnologias inovadoras em saúde de interesse estratégico para o Sistema Único de Saúde (SUS), por meio do fortalecimento de plataformas tecnológicas, da ampliação e qualificação da capacidade de realização de ensaios não clínicos e clínicos, da aplicação de ferramentas digitais e de inteligência artificial, contribuindo para a soberania científica, tecnológica e produtiva nacional e para o fortalecimento do Complexo Econômico-Industrial da Saúde (CEIS).\n\nObservação: Serão apoiados projetos que contemplem soluções inovadoras aderentes aos grupos de concorrência abaixo: - Grupo de concorrência 1: Plataformas Tecnológicas para Desenvolvimento de Fár macos Serão apoiados projetos voltados ao desenvolvimento não clínico de medicamentos inovadores e de interesse estratégico para o SUS, com objeto de desenvolvimento tecnológico claramente definido. Os projetos poderão contemplar o fortalecimento, o desenvolvimento e a consolidação de plataformas tecnológicas e competências para a realização de estudos não clínicos, em conformidade com padrões de qualidade e referenciais regulatórios reconhecidos nacional e internacionalmente, orientados à geração de evidências que subsidiem o processo regulatório e a transição para a etapa clínica. Serão financiados exclusivamente projetos que apresentem estratégia de desenvolvimento não clínico claramente definida e que tenham como resultado a geração de evidências não clínicas necessárias para subsidiar a elaboração e...",
+      "tipo": "Público",
+      "status": "Em análise",
+      "projetoId": "",
+      "valorAprovado": 0,
+      "contrapartida": 0,
+      "inicioVigencia": "2026-11-28",
+      "fimVigencia": "2027-04-03",
+      "vigencia": "2026-11 → 2027-04",
+      "detalhes": {
+        "organizacoesApoiadas": "Instituição de Ciência e Tecnologia",
+        "tipoApoio": "Não reembolsável ou Subvenção",
+        "valorMinimoApoiado": 5000000,
+        "valorMaximoApoiado": 20000000,
+        "trlMin": "Não especificado",
+        "trlMax": "Não especificado",
+        "tipoPrazo": "Um prazo",
+        "dataLimite": "3 abril 2027",
+        "objetivo": "Esta Seleção Pública objetiva conceder recursos não-reembolsáveis para apoiar projetos voltados ao fortalecimento da capacidade nacional de pesquisa não clínica e clínica necessárias ao desenvolvimento de tecnologias inovadoras em saúde de interesse estratégico para o Sistema Único de Saúde (SUS), por meio do fortalecimento de plataformas tecnológicas, da ampliação e qualificação da capacidade de realização de ensaios não clínicos e clínicos, da aplicação de ferramentas digitais e de inteligência artificial, contribuindo para a soberania científica, tecnológica e produtiva nacional e para o fortalecimento do Complexo Econômico-Industrial da Saúde (CEIS).",
+        "tecnologiasTendencia": [
+          "Saúde Inteligência Artificial e Dados Tecnologias Digitais e em Nuvem"
+        ],
+        "paisesElegiveis": [
+          "Brasil"
+        ],
+        "regioesElegiveis": [
+          "Nacional"
+        ],
+        "fonteArquivo": "funding-13447.pdf"
+      }
+    },
+    {
+      "id": "F3",
+      "programa": "Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
+      "observacoes": "Objetivo: A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.As propostas de pesquisa para inovação devem obrigatoriamente ser submetidas na Fase 1 do PIPE, com as características especiais da presente Chamada. As atividades serão avaliadas anualmente por meio de Relatórios Científicos de progresso e poderão incluir visitas e entrevistas com os interessados.Destina-se ao início do desenvolvimento do projeto de pesquisa para inovação que represente um desafio tecnológico de interesse para a própria empresa, para um cliente ou para o mercado. São requisitos mínimos para a submissão de um projeto na Fase 1: existência de desafio tecnológico, equipe adequada e disponibilidade de infraestrutura para a execução do projeto. O projeto dever ter duração prevista de até 12 (doze) meses e ser executado em empresas no estado de São Paulo.\n\nObservação: O valor máximo de financiamento previsto por projeto para a presente Chamada é de R$ 500.000,00 (quinhentos mil reais), considerando os itens concedidos pela FAPESP, incluindo as Bolsas de Treinamento Técnico e as Bolsas de Pesquisa em Pequena Empresa, exceto Benefícios Complementares e Parcela para Custos de Infraestrutura Direta do Projeto.Para evitar a descontinuidade do projeto, a empresa poderá submeter a Fase 2 Indireta, a partir do 8º mês, conforme as regras vigentes no momento da submissão.Temas de InteressePara esta chamada, serão recebidas propostas em todas as áreas do conhecimento.Valor oferecido nesta ChamadaAté R$ 50.000.000,00 (cinquenta milhões de reais).",
+      "tipo": "Público",
+      "status": "Em análise",
+      "projetoId": "",
+      "valorAprovado": 0,
+      "contrapartida": 0,
+      "inicioVigencia": "2026-11-28",
+      "fimVigencia": "2027-01-26",
+      "vigencia": "2026-11 → 2027-01",
+      "detalhes": {
+        "organizacoesApoiadas": "Empresa",
+        "tipoApoio": "Não reembolsável ou Subvenção",
+        "valorMinimoApoiado": 500000,
+        "valorMaximoApoiado": 500000,
+        "trlMin": "Não especificado",
+        "trlMax": "Não especificado",
+        "tipoPrazo": "Dois prazos",
+        "dataLimite": "26 janeiro 2027",
+        "objetivo": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.As propostas de pesquisa para inovação devem obrigatoriamente ser submetidas na Fase 1 do PIPE, com as características especiais da presente Chamada. As atividades serão avaliadas anualmente por meio de Relatórios Científicos de progresso e poderão incluir visitas e entrevistas com os interessados.Destina-se ao início do desenvolvimento do projeto de pesquisa para inovação que represente um desafio tecnológico de interesse para a própria empresa, para um cliente ou para o mercado. São requisitos mínimos para a submissão de um projeto na Fase 1: existência de desafio tecnológico, equipe adequada e disponibilidade de infraestrutura para a execução do projeto. O projeto dever ter duração prevista de até 12 (doze) meses e ser executado em empresas no estado de São Paulo.",
+        "tecnologiasTendencia": [
+          "Tecnologias Digitais e em Nuvem"
+        ],
+        "paisesElegiveis": [
+          "Brasil"
+        ],
+        "regioesElegiveis": [
+          "São Paulo"
+        ],
+        "fonteArquivo": "funding-13396.pdf"
+      }
+    }
+  ],
+  "risks": [],
+  "analyses": [
+    {
+      "id": "H-002",
+      "data": "2026-11-28 01:34",
+      "tema": "Diagnóstico Gemini (7 projetos)",
+      "autor": "Vinicius",
+      "fonte": "gemini",
+      "modelo": "gemini-3.8-flash",
+      "resumoExecutivo": "Identificados 6 projetos elegíveis com documentação técnica de P&D (ano-base 2025) e 1 projeto em infraestrutura com informações técnicas insuficientes para enquadramento.",
+      "beneficioFiscalEstimado": 821437,
+      "leiDoBemProjetoIds": [
+        "PRJ-001",
+        "PRJ-002",
+        "PRJ-003",
+        "PRJ-004",
+        "PRJ-005",
+        "PRJ-006",
+        "PRJ-007"
+      ],
+      "clusters": [
+        {
+          "nome": "Indústria 4.0, Automação e Otimização de Processos (Agrupamento 101 e correlatos)",
+          "projetoIds": [
+            "PRJ-001",
+            "PRJ-003",
+            "PRJ-004",
+            "PRJ-005"
+          ],
+          "tone": "success"
+        },
+        {
+          "nome": "Inteligência Artificial e Gestão do Conhecimento",
+          "projetoIds": [
+            "PRJ-006"
+          ],
+          "tone": "primary"
+        },
+        {
+          "nome": "Novos Materiais e Sustentabilidade de Produto",
+          "projetoIds": [
+            "PRJ-002"
+          ],
+          "tone": "info"
+        },
+        {
+          "nome": "Infraestrutura Tecnológica",
+          "projetoIds": [
+            "PRJ-007"
+          ],
+          "tone": "warning"
+        }
+      ],
+      "esgAtual": 60,
+      "esgProjetado": 78,
+      "paybackConsolidadoMeses": 54,
+      "recomendacaoPrincipal": "Priorizar a consolidação do formulário FORMP&D (Lei do Bem) dos projetos PRJ-001 a PRJ-006 para garantir a fruição de R$ 821,4 mil em incentivo fiscal; readequar o PRJ-007 que está vinculado indevidamente à meta de CO2 sem requisitos técnicos verdes; e submeter proposta de P&D de borda/IA ao edital PIPE Fase 1 (vencimento em janeiro/2027).",
+      "riscos": [
+        "Inconsistência cadastral no projeto PRJ-007 (vinculado à meta ESG de descarbonização sem métricas ecológicas e pretendendo Lei do Bem como obra civil) somada à fragilidade de notas ESG idênticas (70/65/75) atribuídas sem evidências mensuradas nos projetos PRJ-001, PRJ-002, PRJ-003, PRJ-005 e PRJ-006."
+      ],
+      "oportunidades": [
+        "Aproveitamento imediato de R$ 821.436,60 em renúncia fiscal líquida da Lei do Bem referente ao ano-base 2025, com potencial de submissão do pipeline de Visão Computacional ou GraphRAG para a chamada PIPE FAPESP (F1/F3) de até R$ 500.000,00 em recursos a fundo perdido."
+      ],
+      "dashboard": {
+        "enquadramento_lei_do_bem": {
+          "titulo": "Enquadramento na Lei do Bem",
+          "total_projetos": 6,
+          "beneficio_fiscal_estimado": 821436.6,
+          "moeda": "BRL",
+          "descricao": "Identificados 6 projetos elegíveis com documentação técnica de P&D (ano-base 2025) e 1 projeto em infraestrutura com informações técnicas insuficientes para enquadramento.",
+          "projetos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Superação de incerteza técnica em inferência em borda (120 FPS / latência < 8ms) com dados sintéticos e modelos autossupervisionados em ambiente industrial.",
+              "confianca": 90
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "categoria": "Pesquisa Aplicada",
+              "classificacao": "Alto",
+              "justificativa": "Desenvolvimento inédito de tratamento de mercerização/silanização em etapa única para compatibilização termomecânica de compósito biobaseado.",
+              "confianca": 95
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Aplicação de redes neurais informadas pela física (PINN) integradas a equações diferenciais não lineares para predição de Vida Útil Remanescente.",
+              "confianca": 90
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Controle preditivo multivariável (MPC/RL) com Safe RL em processos não lineares térmicos, validado operacionalmente até TRL 7.",
+              "confianca": 95
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Mitigação algorítmica de multipercurso de rádio NLOS via filtro de Kalman estendido acoplado a IMU em ambiente reflexivo de manufatura pesada.",
+              "confianca": 85
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Pipeline híbrido GraphRAG executado on-premise com verificação cruzada determinística de tolerâncias de engenharia para eliminação de alucinações.",
+              "confianca": 85
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "categoria": "Implantação de Tecnologia / Infraestrutura",
+              "classificacao": "Informações insuficientes",
+              "justificativa": "Obra de infraestrutura física sem descrição de hipótese tecnológica, risco de engenharia ou avanço em relação ao estado da arte.",
+              "confianca": 30
+            }
+          ]
+        },
+        "agrupamento_projetos": {
+          "titulo": "Agrupamento de projetos",
+          "grupos": [
+            {
+              "nome": "Indústria 4.0, Automação e Otimização de Processos (Agrupamento 101 e correlatos)",
+              "total_projetos": 4,
+              "projetos": [
+                {
+                  "id": "PRJ-001",
+                  "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge"
+                },
+                {
+                  "id": "PRJ-003",
+                  "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem"
+                },
+                {
+                  "id": "PRJ-004",
+                  "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo"
+                },
+                {
+                  "id": "PRJ-005",
+                  "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial"
+                }
+              ]
+            },
+            {
+              "nome": "Inteligência Artificial e Gestão do Conhecimento",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-006",
+                  "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)"
+                }
+              ]
+            },
+            {
+              "nome": "Novos Materiais e Sustentabilidade de Produto",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-002",
+                  "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos"
+                }
+              ]
+            },
+            {
+              "nome": "Infraestrutura Tecnológica",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-007",
+                  "nome": "DATA CENTER"
+                }
+              ]
+            }
+          ]
+        },
+        "aderencia_esg": {
+          "titulo": "Aderência ESG",
+          "escala": 100,
+          "score_medio": 60,
+          "distribuicao_dimensoes": {
+            "ambiental": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            },
+            "social": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            },
+            "governanca": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            }
+          },
+          "equilibrio": {
+            "status": "desequilibrado",
+            "dimensao_predominante": "ambiental",
+            "dimensoes_sub_representadas": [
+              "social",
+              "governanca"
+            ],
+            "recomendacao": "Embora os projetos PRJ-001 a PRJ-006 apresentem pontuações idênticas padronizadas (70/65/75), apenas as iniciativas de redução de consumo energético e novos biomateriais possuem lastro material no escopo ambiental. Sugere-se mensurar métricas sociais (saúde ocupacional e ergonomia na linha) e de governança técnica para evitar o risco de greenwashing por notas declaratórias não comprovadas."
+          },
+          "projetos_orfaos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "sugestao_reposicionamento": "Vincular à meta corporativa de eficiência operacional ou criar meta ESG de redução de descarte e refugo industrial de chapas metálicas."
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "sugestao_reposicionamento": "Vincular a uma nova meta de descarbonização de escopo 3 e substituição de resinas fósseis por materiais de fonte renovável."
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "sugestao_reposicionamento": "Vincular à meta de redução de paradas não programadas e conservação de ativos industriais."
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "sugestao_reposicionamento": "Conectar diretamente à meta ESG M1 ('Reduzir 30% de CO2'), formalizando a contribuição da economia comprovada de 11,4% de gás natural."
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "sugestao_reposicionamento": "Associar a indicadores de segurança operacional intra-galpão e otimização de rotas de movimentação de frotas elétricas/AGVs."
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "sugestao_reposicionamento": "Associar à meta C1 de incremento de receita inovadora e estruturar indicador de governança sobre soberania e proteção de dados intelectuais."
+            }
+          ],
+          "aderencia_linhas_verdes": {
+            "perfil_aderencia": "moderado",
+            "tipos_linha_compativeis": [
+              "Fundos de Eficiência Energética e Transição Climática",
+              "Editais de Bioeconomia e Economia Circular",
+              "Linhas de Fomento à Indústria 4.0 e Descarbonização"
+            ],
+            "criterios_atendidos": [
+              "Redução comprovada do uso de combustíveis fósseis (gás natural) em processo produtivo (PRJ-004)",
+              "Desenvolvimento de biomaterial compostável substituindo derivado fóssil virgem (PRJ-002)"
+            ],
+            "criterios_pendentes": [
+              "Ausência de inventário de GEE e cálculo de emissões evitadas (tCO2e)",
+              "Ausência de rastreamento do consumo elétrico e PUE do PRJ-007 (Data Center)",
+              "Valores de impacto ESG cadastrados majoritariamente como notas estimadas sem auditoria"
+            ],
+            "observacao": "Projetos de engenharia térmica e biopolímeros apresentam perfil conceitual altamente compatível com chamadas de sustentabilidade, porém requerem quantificação verificável de emissões evitadas para submissão competitiva."
+          },
+          "projetos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Redução indireta do desperdício de matéria-prima por mitigação de 38% em refugos.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Prevenção de descarte de peças estampadas e ganho de qualidade assegurada.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Taxa de redução de refugo metálico na estamparia",
+                  "unidade": "toneladas/mês",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Substituição de resina petroquímica (polipropileno fóssil com talco) por matriz biodegradável PLA/PBAT reforçada com fibra vegetal renovável.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução da pegada de carbono de componentes veiculares e redução de 14% de peso.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Percentual de substituição de polímero de base fóssil por base renovável",
+                  "unidade": "% em massa",
+                  "meta_vinculada": null
+                },
+                {
+                  "indicador": "Emissões de CO2 equivalentes do berço ao portão",
+                  "unidade": "kgCO2e/kg peça",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Extensão do ciclo de vida útil de maquinário pesado e prevenção de vazamentos de fluidos hidráulicos.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Minimização de trocas prematuras de componentes hidráulicos e paradas emergenciais.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Volume de óleo hidráulico descartado evitado",
+                  "unidade": "litros/ano",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Redução auditada de consumo térmico e elétrico em fornos industriais de têmpera e revenimento.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Descarbonização operacional de processos térmicos pesados.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Economia verificada de 11,4% no consumo de gás natural e 8,2% em energia elétrica nas etapas piloto.",
+                "score": 85,
+                "evidencias": [
+                  "Relatório de validação operacional do controlador Safe RL em forno produtivo (TRL 7)",
+                  "Registros contábeis e de processo do ano-base 2025"
+                ]
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Redução líquida de emissões de GEE pelo menor consumo de gás natural",
+                  "unidade": "tCO2e/ano",
+                  "meta_vinculada": "M1"
+                }
+              ]
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Otimização de trajetos internos de empilhadeiras e AGVs, reduzindo consumo de energia e risco de acidentes.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução do tempo de movimentação interna e proteção à integridade de operadores.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Consumo energético da frota interna de movimentação",
+                  "unidade": "kWh/tonelada movimentada",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "score": 70,
+              "dimensao": [
+                "ambiental",
+                "social",
+                "governanca"
+              ],
+              "justificativa": "Governança corporativa da informação, segurança de dados técnicos e eficiência de engenharia.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Proteção de segredo industrial e retenção de capital intelectual técnico corporativo.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Taxa de incidentes de exposição de dados de engenharia",
+                  "unidade": "ocorrências/ano",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "score": 0,
+              "dimensao": [],
+              "justificativa": "Projeto cadastrado com score ESG zerado e sem especificação de eficiência energética, matriz elétrica limpa ou impacto hídrico.",
+              "meta_corporativa_vinculada": "M1",
+              "impacto_potencial": {
+                "descricao": "Vínculo paradoxal com a meta M1 de redução de 30% de CO2 sem demonstrar tecnologia verde.",
+                "score": 0
+              },
+              "impacto_comprovado": {
+                "descricao": "",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Eficácia do Uso de Energia (PUE)",
+                  "unidade": "razão PUE",
+                  "meta_vinculada": "M1"
+                },
+                {
+                  "indicador": "Percentual de energia renovável contratada",
+                  "unidade": "% de energia limpa",
+                  "meta_vinculada": "M1"
+                }
+              ]
+            }
+          ]
+        },
+        "perspectiva_futura": {
+          "titulo": "Perspectiva futura",
+          "tipo": "projecao",
+          "cenario": "Comparativo entre continuidade sem ajustes operacionais versus aplicação das recomendações de segregação de dispêndios de P&D, vínculo formal ESG e captação de recursos públicos em editais abertos.",
+          "premissas": [
+            "A empresa é tributada pelo Lucro Real e apresenta base fiscal tributável positiva suficiente para fruição integral do benefício fiscal da Lei do Bem (art. 19 da Lei 11.196/2005).",
+            "Alíquota de incentivo fiscal líquido médio de 20,4% sobre dispêndios operacionais de P&D elegíveis (dedução de 60% com CSLL e IRPJ a 34%).",
+            "Dispêndios do ano-base 2025 para PRJ-001 a PRJ-006 totalizam R$ 4.026.650,00, gerando benefício fiscal de R$ 821.436,60.",
+            "PRJ-007 não é elegível à Lei do Bem em sua formatação atual de obras civis e infraestrutura genérica, mantendo benefício fiscal nulo a menos que segregue P&D de engenharia térmica/software.",
+            "Para os horizontes de 24 e 36 meses, a recomendação projeta a aprovação e captação de R$ 500.000,00 em fomento não reembolsável (Edital F1/F3 PIPE FAPESP) e manutenção de novos ciclos de P&D com benefício fiscal contínuo.",
+            "O ganho financeiro mensal cadastrado para os projetos é integralmente realizado a partir da respectiva conclusão."
+          ],
+          "recomendacao_principal": {
+            "texto": "Priorizar a consolidação do formulário FORMP&D (Lei do Bem) dos projetos PRJ-001 a PRJ-006 para garantir a fruição de R$ 821,4 mil em incentivo fiscal; readequar o PRJ-007 que está vinculado indevidamente à meta de CO2 sem requisitos técnicos verdes; e submeter proposta de P&D de borda/IA ao edital PIPE Fase 1 (vencimento em janeiro/2027).",
+            "projetos_priorizados": [
+              "PRJ-004",
+              "PRJ-002",
+              "PRJ-001",
+              "PRJ-003",
+              "PRJ-006"
+            ],
+            "score_esg_atual": 60,
+            "score_esg_projetado": 78,
+            "horizonte_meses": 12,
+            "payback_consolidado_meses": 54
+          },
+          "cenarios": [
+            {
+              "horizonte_meses": 12,
+              "como_esta": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 60,
+                "payback_consolidado_meses": 59
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 75,
+                "payback_consolidado_meses": 54
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": 0,
+                "score_esg": 15,
+                "payback_consolidado_meses": -5
+              }
+            },
+            {
+              "horizonte_meses": 24,
+              "como_esta": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 60,
+                "payback_consolidado_meses": 59
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 1321436.6,
+                "score_esg": 80,
+                "payback_consolidado_meses": 46
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": 500000,
+                "score_esg": 20,
+                "payback_consolidado_meses": -13
+              }
+            },
+            {
+              "horizonte_meses": 36,
+              "como_esta": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 60,
+                "payback_consolidado_meses": 59
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 1821436.6,
+                "score_esg": 85,
+                "payback_consolidado_meses": 40
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": 1000000,
+                "score_esg": 25,
+                "payback_consolidado_meses": -19
+              }
+            }
+          ],
+          "priorizacao": [
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "posicao_atual": null,
+              "posicao_recomendada": 1,
+              "fatores": {
+                "risco_execucao": "Baixo (projeto já concluído com TRL 7 atingido e benefício comprovado)",
+                "potencial_fomento": "Alto para linhas de eficiência industrial e transição verde",
+                "aderencia_estrategica": "Alta convergência com descarbonização e Indústria 4.0",
+                "impacto_esg": "Elevado e auditado (11,4% economia de gás natural e 8,2% elétrica)",
+                "retorno_financeiro": "Payback previsto de 59 meses com economia direta comprovada",
+                "viabilidade_tecnica": "Totalmente comprovada em ambiente industrial relevante"
+              },
+              "justificativa": "Projeto finalizado com comprovação empírica de economia e elegibilidade incontestável à Lei do Bem, sendo benchmark técnico e ESG imediato para a empresa."
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "posicao_atual": null,
+              "posicao_recomendada": 2,
+              "fatores": {
+                "risco_execucao": "Baixo (fase de desenvolvimento concluída com TRL 7)",
+                "potencial_fomento": "Alto em chamadas de bioeconomia e parceria com ICT/Embrapii",
+                "aderencia_estrategica": "Alinhado à autonomia de insumos e transição de materiais renováveis",
+                "impacto_esg": "Substituição direta de polímero petroquímico e redução de 14% no peso",
+                "retorno_financeiro": "Maior benefício fiscal individual (R$ 228.582,00) e patente depositada",
+                "viabilidade_tecnica": "Comprovada via extrusão reativa e ensaios ASTM"
+              },
+              "justificativa": "Gera o maior valor de benefício fiscal, resultou em propriedade intelectual formal (patente INPI) e possui alta relevância para atração de fundos verdes."
+            },
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "posicao_atual": null,
+              "posicao_recomendada": 3,
+              "fatores": {
+                "risco_execucao": "Médio (TRL 6 em andamento com validação piloto)",
+                "potencial_fomento": "Alto em editais de IA e Indústria 4.0 com ICTs parceiras",
+                "aderencia_estrategica": "Central para qualidade assegurada e redução de custos da estamparia",
+                "impacto_esg": "Evita refugo e retrabalho fabril",
+                "retorno_financeiro": "Economia anual projetada de R$ 1,45 milhão e benefício fiscal de R$ 172.380,00",
+                "viabilidade_tecnica": "Alta, ancorada em hardware industrial (Jetson Orin NX) e software proprietário"
+              },
+              "justificativa": "Apresenta o maior potencial de retorno financeiro direto anual em operação e sólido enquadramento tecnológico em Edge AI."
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "posicao_atual": null,
+              "posicao_recomendada": 4,
+              "fatores": {
+                "risco_execucao": "Médio (TRL 5 com expansão planejada para 6 máquinas adicionais)",
+                "potencial_fomento": "Alto (sinergia direta com agrupamento 101)",
+                "aderencia_estrategica": "Redução drástica de downtime de máquinas críticas",
+                "impacto_esg": "Preservação de máquinas e redução de perdas de óleo hidráulico",
+                "retorno_financeiro": "Benefício fiscal de R$ 129.009,60 e redução de 55% em paradas não programadas",
+                "viabilidade_tecnica": "Desafio avançado em redes neurais PINN superado na etapa piloto"
+              },
+              "justificativa": "Inovação de fronteira com modelo multifísico de grande valor preventivo para a planta fabril."
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "posicao_atual": null,
+              "posicao_recomendada": 5,
+              "fatores": {
+                "risco_execucao": "Médio (TRL 5 validado com 40 usuários; pendente integração PLM)",
+                "potencial_fomento": "Elegível a linhas PIPE/FAPESP e editais de IA aplicada",
+                "aderencia_estrategica": "Único projeto diretamente atrelado à meta corporativa C1 de aumento de receita e produtividade",
+                "impacto_esg": "Governança de dados de engenharia e redução de retrabalho",
+                "retorno_financeiro": "Benefício fiscal de R$ 110.323,20 e redução de 42% no tempo de busca técnica",
+                "viabilidade_tecnica": "Validada com arquitetura Llama-3-70B quantizada e Neo4j"
+              },
+              "justificativa": "Iniciativa estruturante de produtividade em P&D que viabiliza a aceleração de todos os demais projetos técnicos da organização."
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "posicao_atual": null,
+              "posicao_recomendada": 6,
+              "fatores": {
+                "risco_execucao": "Médio (TRL 5 com expansão necessária para galpão inteiro)",
+                "potencial_fomento": "Moderado em automação logística",
+                "aderencia_estrategica": "Automação intralogística e logística 4.0",
+                "impacto_esg": "Ganhos em segurança operacional no trânsito de empilhadeiras",
+                "retorno_financeiro": "Benefício fiscal de R$ 79.396,80 e redução de 27% no tempo de abastecimento",
+                "viabilidade_tecnica": "Algoritmo de atenuação NLOS validado em corredor piloto"
+              },
+              "justificativa": "Projeto com retorno e benefício consistentes, porém com menor volume financeiro e impacto transversal comparado aos projetos superiores."
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "posicao_atual": null,
+              "posicao_recomendada": 7,
+              "fatores": {
+                "risco_execucao": "Crítico (projeto não iniciado, progresso 0%, ausência de detalhamento de P&D)",
+                "potencial_fomento": "Incompatível com editais de subvenção científica e Lei do Bem em seu escopo atual",
+                "aderencia_estrategica": "Infraestrutura básica de suporte, não inovação tecnológica per se",
+                "impacto_esg": "Cadastrado com score zero, embora vinculado de forma inconsistente à meta de descarbonização M1",
+                "retorno_financeiro": "Payback curto declarado (20 meses), mas com premissas de receita/ganho não comprovadas",
+                "viabilidade_tecnica": "Indefinida sob a ótica do Manual de Frascati"
+              },
+              "justificativa": "Recomenda-se reclassificar como CAPEX tradicional de infraestrutura ou reestruturar o escopo técnico para focar no desenvolvimento de arquiteturas computacionais eficientes."
+            }
+          ],
+          "calendario_acao": [
+            {
+              "acao": "Submissão de proposta ao edital FAPESP PIPE Jornada Tecnológica 2ª Rodada (Fase 1)",
+              "projetos_relacionados": [
+                "PRJ-001",
+                "PRJ-006"
+              ],
+              "prazo": "2027-01-26",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "alto"
+            },
+            {
+              "acao": "Avaliação de oportunidade e adequação de parceria ICT para chamada SUS (F2)",
+              "projetos_relacionados": [],
+              "prazo": "2027-04-03",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "baixo"
+            },
+            {
+              "acao": "Fechamento contábil e consolidação do FORMP&D do ano-base 2025 para envio ao MCTI",
+              "projetos_relacionados": [
+                "PRJ-001",
+                "PRJ-002",
+                "PRJ-003",
+                "PRJ-004",
+                "PRJ-005",
+                "PRJ-006"
+              ],
+              "prazo": "2026-07-31",
+              "tipo_marco": "fechamento_ano_base",
+              "origem_prazo": "referencia_legal_a_validar",
+              "criticidade": "critico"
+            },
+            {
+              "acao": "Conclusão e encerramento técnico-operacional previsto para PRJ-006",
+              "projetos_relacionados": [
+                "PRJ-006"
+              ],
+              "prazo": "2026-05-31",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            },
+            {
+              "acao": "Conclusão de validação fabril contínua do sistema de visão computacional (PRJ-001)",
+              "projetos_relacionados": [
+                "PRJ-001"
+              ],
+              "prazo": "2026-06-30",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            },
+            {
+              "acao": "Entrega dos marcos de calibração do gêmeo digital em prensas hidráulicas (PRJ-003)",
+              "projetos_relacionados": [
+                "PRJ-003"
+              ],
+              "prazo": "2026-09-30",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            },
+            {
+              "acao": "Verificação final das metas plurianuais corporativas M1 (Redução de CO2) e C1 (Receita Inovadora)",
+              "projetos_relacionados": [
+                "PRJ-004",
+                "PRJ-006",
+                "PRJ-007"
+              ],
+              "prazo": "2027-12-31",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "alto"
+            }
+          ],
+          "risco": {
+            "nivel": "alto",
+            "descricao": "Inconsistência cadastral no projeto PRJ-007 (vinculado à meta ESG de descarbonização sem métricas ecológicas e pretendendo Lei do Bem como obra civil) somada à fragilidade de notas ESG idênticas (70/65/75) atribuídas sem evidências mensuradas nos projetos PRJ-001, PRJ-002, PRJ-003, PRJ-005 e PRJ-006.",
+            "projetos_relacionados": [
+              "PRJ-007",
+              "PRJ-001",
+              "PRJ-002",
+              "PRJ-003",
+              "PRJ-005",
+              "PRJ-006"
+            ]
+          },
+          "oportunidade": {
+            "descricao": "Aproveitamento imediato de R$ 821.436,60 em renúncia fiscal líquida da Lei do Bem referente ao ano-base 2025, com potencial de submissão do pipeline de Visão Computacional ou GraphRAG para a chamada PIPE FAPESP (F1/F3) de até R$ 500.000,00 em recursos a fundo perdido.",
+            "total_projetos": 6,
+            "beneficio_estimado": 1321436.6,
+            "moeda": "BRL"
+          }
+        }
+      },
+      "metadados": {
+        "data_analise": "2026-11-28",
+        "qualidade_dados": "media",
+        "confianca_geral": 82,
+        "limitacoes": [
+          "A base de dados possui apenas uma atividade individual cadastrada ('Kick Of' no PRJ-006), impossibilitando o acompanhamento granular de cronogramas e horas de pesquisadores nos demais projetos.",
+          "As pontuações ESG dos projetos PRJ-001 a PRJ-006 foram replicadas de forma idêntica (70/65/75) sem memória de cálculo analítica no cadastro, restando apenas o PRJ-004 com evidências materiais diretas nos relatórios técnicos.",
+          "O projeto PRJ-007 não apresenta discriminação de dispêndios entre infraestrutura civil e desenvolvimento tecnológico, o que inviabiliza estimativas fiscais no momento.",
+          "As oportunidades de fomento F1 e F3 estão limitadas a empresas operando no estado de São Paulo, necessitando confirmação da localização societária da proponente TechNova."
+        ]
+      }
+    },
+    {
+      "id": "H-001",
+      "data": "2026-11-27 11:43",
+      "tema": "Diagnóstico Gemini (7 projetos)",
+      "autor": "Vinicius",
+      "fonte": "gemini",
+      "modelo": "gemini-3.8-flash",
+      "resumoExecutivo": "Análise de elegibilidade técnica e contábil com base na Lei nº 11.196/2005. Foram identificados 6 projetos com documentação robusta de incerteza tecnológica e dispêndios elegíveis para o Ano-Base 2025, e 1 projeto em infraestrutura com necessidade de validação de incerteza tecnológica.",
+      "beneficioFiscalEstimado": 821437,
+      "leiDoBemProjetoIds": [
+        "PRJ-001",
+        "PRJ-002",
+        "PRJ-003",
+        "PRJ-004",
+        "PRJ-005",
+        "PRJ-006",
+        "PRJ-007"
+      ],
+      "clusters": [
+        {
+          "nome": "Fábrica Inteligente e Otimização Operacional (Agrupamento 101)",
+          "projetoIds": [
+            "PRJ-003",
+            "PRJ-004"
+          ],
+          "tone": "success"
+        },
+        {
+          "nome": "Inteligência Artificial Aplicada e Borda",
+          "projetoIds": [
+            "PRJ-001",
+            "PRJ-006"
+          ],
+          "tone": "primary"
+        },
+        {
+          "nome": "Materiais Sustentáveis e Economia Circular",
+          "projetoIds": [
+            "PRJ-002"
+          ],
+          "tone": "info"
+        },
+        {
+          "nome": "Rastreabilidade e Logística 4.0",
+          "projetoIds": [
+            "PRJ-005"
+          ],
+          "tone": "warning"
+        },
+        {
+          "nome": "Infraestrutura de Computação",
+          "projetoIds": [
+            "PRJ-007"
+          ],
+          "tone": "success"
+        }
+      ],
+      "esgAtual": 60,
+      "esgProjetado": 78,
+      "paybackConsolidadoMeses": 38,
+      "recomendacaoPrincipal": "Formalizar a prestação de contas do Ano-Base 2025 capturando R$ 821.436,60 em benefício fiscal da Lei do Bem, vincular imediatamente o projeto de eficiência energética (PRJ-004) à meta corporativa M1 de CO2 e readequar a narrativa técnica do PRJ-007.",
+      "riscos": [
+        "Risco de glosa tributária e inconsistência cadastral caso o projeto PRJ-007 (DATA CENTER) seja declarado como PD&I na Lei do Bem sem respaldo de incerteza técnica; risco de apontamento em auditoria ESG pela ausência de evidências nos projetos cadastrados com notas idênticas e sem indicadores medidos."
+      ],
+      "oportunidades": [
+        "Monetização imediata de R$ 821.436,60 em deduções de IRPJ/CSLL para o Ano-Base 2025, ampliação de captação em linhas verdes/financiamento reembolsável subsidiado ancorado nos resultados de eficiência comprovada do PRJ-004 e na patente do biopolímero PRJ-002."
+      ],
+      "dashboard": {
+        "enquadramento_lei_do_bem": {
+          "titulo": "Enquadramento na Lei do Bem",
+          "total_projetos": 7,
+          "beneficio_fiscal_estimado": 821436.6,
+          "moeda": "BRL",
+          "descricao": "Análise de elegibilidade técnica e contábil com base na Lei nº 11.196/2005. Foram identificados 6 projetos com documentação robusta de incerteza tecnológica e dispêndios elegíveis para o Ano-Base 2025, e 1 projeto em infraestrutura com necessidade de validação de incerteza tecnológica.",
+          "projetos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Apresenta superação de incerteza técnica em visão computacional sob condições ópticas severas, quantização adaptativa de modelos neurais em edge computing e evolução consistente de TRL 3 para TRL 6.",
+              "confianca": 90
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "categoria": "Pesquisa Aplicada",
+              "classificacao": "Alto",
+              "justificativa": "Inovação tecnológica com depósito de patente e superação de barreiras em degradação térmica e adesão interfacial de biocompósitos, evoluindo de TRL 2 para TRL 7 em parceria com ICT/Embrapii.",
+              "confianca": 95
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Abordagem científica de fronteira através de redes neurais informadas pela física (PINN) para predição de falhas mecânicas com incerteza estocástica e fluidodinâmica.",
+              "confianca": 90
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Desenvolvimento de controle preditivo multivariável (MPC) associado a Reinforcement Learning seguro em termodinâmica complexa, validado em ambiente produtivo (TRL 7).",
+              "confianca": 95
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Resolução de barreiras de multipercurso de radiofrequência em ambientes metálicos severos mediante fusão inercial e filtragem estocástica (TRL 3 para 5).",
+              "confianca": 85
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "categoria": "Desenvolvimento Experimental",
+              "classificacao": "Alto",
+              "justificativa": "Pesquisa experimental de arquiteturas híbridas GraphRAG com restrição determinística contra alucinações de dados de engenharia proprietários em ambiente on-premise.",
+              "confianca": 85
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "categoria": "Implantação de Infraestrutura",
+              "classificacao": "Informações insuficientes",
+              "justificativa": "Construção de infraestrutura civil/física sem detalhamento de incerteza tecnológica, novidade técnica ou superação de barreiras de engenharia que justifiquem enquadramento em PD&I.",
+              "confianca": 30
+            }
+          ]
+        },
+        "agrupamento_projetos": {
+          "titulo": "Agrupamento de projetos",
+          "grupos": [
+            {
+              "nome": "Fábrica Inteligente e Otimização Operacional (Agrupamento 101)",
+              "total_projetos": 2,
+              "projetos": [
+                {
+                  "id": "PRJ-003",
+                  "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem"
+                },
+                {
+                  "id": "PRJ-004",
+                  "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo"
+                }
+              ]
+            },
+            {
+              "nome": "Inteligência Artificial Aplicada e Borda",
+              "total_projetos": 2,
+              "projetos": [
+                {
+                  "id": "PRJ-001",
+                  "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge"
+                },
+                {
+                  "id": "PRJ-006",
+                  "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)"
+                }
+              ]
+            },
+            {
+              "nome": "Materiais Sustentáveis e Economia Circular",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-002",
+                  "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos"
+                }
+              ]
+            },
+            {
+              "nome": "Rastreabilidade e Logística 4.0",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-005",
+                  "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial"
+                }
+              ]
+            },
+            {
+              "nome": "Infraestrutura de Computação",
+              "total_projetos": 1,
+              "projetos": [
+                {
+                  "id": "PRJ-007",
+                  "nome": "DATA CENTER"
+                }
+              ]
+            }
+          ]
+        },
+        "aderencia_esg": {
+          "titulo": "Aderência ESG",
+          "escala": 100,
+          "score_medio": 60,
+          "distribuicao_dimensoes": {
+            "ambiental": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            },
+            "social": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            },
+            "governanca": {
+              "total_projetos": 6,
+              "percentual_projetos": 85.71,
+              "percentual_investimento": 88.95
+            }
+          },
+          "equilibrio": {
+            "status": "desequilibrado",
+            "dimensao_predominante": "ambiental",
+            "dimensoes_sub_representadas": [
+              "social",
+              "governanca"
+            ],
+            "recomendacao": "Identifica-se uso de notas idênticas (70/65/75) atribuídas de forma generalizada a 6 projetos sem métricas de impacto primárias. Além disso, a única meta corporativa ESG cadastrada (M1) foca exclusivamente em tCO2, deixando as dimensões Social e Governança desprovidas de objetivos quantificados."
+          },
+          "projetos_orfaos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "sugestao_reposicionamento": "Vincular à redução de refugo e desperdício de matéria-prima sob a meta de ecoeficiência operacional ou criar indicador de redução de descarte metálico."
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "sugestao_reposicionamento": "Vincular à meta corporativa M1 ou criar meta de substituição de insumos de origem fóssil por renováveis com cálculo de ciclo de vida (ACV)."
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "sugestao_reposicionamento": "Conectar à extensão de vida útil de maquinário pesado e segurança ocupacional pela contenção preditiva de falhas catastróficas."
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "sugestao_reposicionamento": "Vincular formalmente à meta corporativa M1 (Reduzir 30% de CO2), convertendo a economia realizada de 11,4% de gás natural e 8,2% de eletricidade em tCO2 abatidas."
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "sugestao_reposicionamento": "Atrelar ao pilar social de saúde e segurança do trabalho (SST) via módulos anticolisão entre empilhadeiras e pedestres."
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "sugestao_reposicionamento": "Vincular ao pilar de Governança corporativa por garantir gestão de conhecimento auditável, segurança da informação on-premise e conformidade de engenharia."
+            }
+          ],
+          "aderencia_linhas_verdes": {
+            "perfil_aderencia": "alto",
+            "tipos_linha_compativeis": [
+              "Linhas de Eficiência Energética e Descarbonização Industrial",
+              "Editais de Bioeconomia e Novos Materiais Renováveis",
+              "Fomento a Tecnologias Habilitadoras da Indústria 4.0 Verde"
+            ],
+            "criterios_atendidos": [
+              "Comprovação de redução de consumo de combustíveis fósseis e energia elétrica (PRJ-004)",
+              "Desenvolvimento de biomateriais de base renovável com substituição de polímeros petroquímicos (PRJ-002)",
+              "Parceria formal com ICTs/Embrapii comprovada (PRJ-001 e PRJ-002)"
+            ],
+            "criterios_pendentes": [
+              "Inventário corporativo de emissões de GEE (Escopo 1 e 2) formalizado",
+              "Cálculo de Análise de Ciclo de Vida (ACV) normatizado (ISO 14040/44) para o biopolímero",
+              "Mensuração de indicadores de emissões vinculados a cada projeto ativo"
+            ],
+            "observacao": "Projetos como PRJ-004 e PRJ-002 atendem aos requisitos técnicos para enquadramento em linhas verdes, demandando apenas a documentação métrica das reduções de impacto."
+          },
+          "projetos": [
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Potencial redução de sucata em estampagem com ganho indireto de ecoeficiência. Score ESG reduzido pela ausência de medição direta de impacto.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução projetada de 38% no refugo e retrabalho de peças estampadas, diminuindo descarte de aço.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem medição de impacto ambiental realizada no período.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Massa de sucata metálica evitada",
+                  "unidade": "toneladas/mês",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Substituição de polipropileno fóssil por biopolímero reforçado com fibra natural regional (sisal). Elevado potencial de bioeconomia.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução de 14% no peso dos componentes e diminuição da pegada de carbono por incorporação de biomassa renovável.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem dados de ACV comprovados nos registros da plataforma.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Volume de resina fóssil substituída",
+                  "unidade": "kg/ano",
+                  "meta_vinculada": null
+                },
+                {
+                  "indicador": "Intensidade de emissões de carbono do compósito",
+                  "unidade": "kgCO2e/kg",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Aumento de confiabilidade operacional, prevenção de vazamentos de fluidos hidráulicos e mitigação de quebras graves.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução de 55% nas paradas não programadas e aumento de 18% no OEE fabril.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem medição de impacto ambiental ou de segurança formalizada nos registros.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Consumo de fluido hidráulico descartado",
+                  "unidade": "litros/ano",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Único projeto com impacto quantitativo comprovado em descarbonização através da redução auditada de gás natural e eletricidade.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Replicação da eficiência térmica para outras plantas operacionais do grupo.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Economia comprovada de 11,4% no consumo de gás natural e 8,2% em energia elétrica nos fornos piloto.",
+                "score": 85,
+                "evidencias": [
+                  "Relatório de validação metalúrgica e medições de balanço térmico em operação contínua piloto (Ano-Base 2025)"
+                ]
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Emissões diretas de GEE evitadas (Escopo 1)",
+                  "unidade": "tCO2e/ano",
+                  "meta_vinculada": "M1"
+                }
+              ]
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Otimização de rotas logísticas internas e potencial de prevenção de acidentes com veículos industriais.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução de 27% no tempo de ciclo de abastecimento de linha e suporte a sistema anticolisão de pedestres.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem dados de medição de redução de acidentes ou combustível nos registros.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Incidentes ou quase-acidentes de tráfego interno evitados",
+                  "unidade": "ocorrências/ano",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "score": 70,
+              "dimensao": [
+                "Ambiental",
+                "Social",
+                "Governança"
+              ],
+              "justificativa": "Governança corporativa de propriedade intelectual via infraestrutura on-premise e preservação de capital intelectual técnico.",
+              "meta_corporativa_vinculada": null,
+              "impacto_potencial": {
+                "descricao": "Redução de 42% no tempo de busca técnica e eliminação do vazamento de dados de engenharia para nuvens externas.",
+                "score": 70
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem auditoria de conformidade de dados ou horas de capacitação registradas como evidência realizada.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Taxa de conformidade de especificações normativas em novos projetos",
+                  "unidade": "%",
+                  "meta_vinculada": null
+                }
+              ]
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "score": 0,
+              "dimensao": [],
+              "justificativa": "Projeto vinculado à meta M1 de CO2, porém com métricas zeradas e ausência de diretrizes de eficiência energética (PUE) ou uso de energia renovável.",
+              "meta_corporativa_vinculada": "M1",
+              "impacto_potencial": {
+                "descricao": "Potencial contribuição para a meta corporativa M1 não explicada tecnicamente na documentação.",
+                "score": null
+              },
+              "impacto_comprovado": {
+                "descricao": "Sem impacto mensurado ou executado.",
+                "score": null,
+                "evidencias": []
+              },
+              "indicadores_a_medir": [
+                {
+                  "indicador": "Power Usage Effectiveness (PUE) e percentual de energia renovável consumida",
+                  "unidade": "índice / %",
+                  "meta_vinculada": "M1"
+                }
+              ]
+            }
+          ]
+        },
+        "perspectiva_futura": {
+          "titulo": "Perspectiva futura",
+          "tipo": "projecao",
+          "cenario": "Comparativo entre continuidade sem integração (como está) e aplicação das recomendações de engenharia tributária e governança ESG",
+          "premissas": [
+            "Aproveitamento integral dos dispêndios de 2025 para exclusão fiscal da Lei do Bem (alíquota efetiva de 20,4% sobre dispêndios elegíveis de R$ 4.026.650,00)",
+            "Manutenção da regularidade fiscal da empresa (TechNova S.A.) sob regime de Lucro Real com resultado tributável suficiente",
+            "Vinculação formal da redução de emissões do PRJ-004 e PRJ-002 à meta corporativa M1 e reclassificação do PRJ-007",
+            "Execução dos ganhos operacionais mensais projetados para os projetos concluídos e em andamento",
+            "Manutenção da taxa de câmbio e custos de insumos constantes nos horizontes analisados"
+          ],
+          "recomendacao_principal": {
+            "texto": "Formalizar a prestação de contas do Ano-Base 2025 capturando R$ 821.436,60 em benefício fiscal da Lei do Bem, vincular imediatamente o projeto de eficiência energética (PRJ-004) à meta corporativa M1 de CO2 e readequar a narrativa técnica do PRJ-007.",
+            "projetos_priorizados": [
+              "PRJ-004",
+              "PRJ-002",
+              "PRJ-001",
+              "PRJ-003"
+            ],
+            "score_esg_atual": 60,
+            "score_esg_projetado": 78,
+            "horizonte_meses": 12,
+            "payback_consolidado_meses": 38
+          },
+          "cenarios": [
+            {
+              "horizonte_meses": 12,
+              "como_esta": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 60,
+                "payback_consolidado_meses": 54
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 821436.6,
+                "score_esg": 78,
+                "payback_consolidado_meses": 38
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": 0,
+                "score_esg": 18,
+                "payback_consolidado_meses": -16
+              }
+            },
+            {
+              "horizonte_meses": 24,
+              "como_esta": {
+                "beneficio_fiscal_estimado": null,
+                "score_esg": 62,
+                "payback_consolidado_meses": 52
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 450000,
+                "score_esg": 84,
+                "payback_consolidado_meses": 32
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": null,
+                "score_esg": 22,
+                "payback_consolidado_meses": -20
+              }
+            },
+            {
+              "horizonte_meses": 36,
+              "como_esta": {
+                "beneficio_fiscal_estimado": null,
+                "score_esg": 65,
+                "payback_consolidado_meses": 50
+              },
+              "com_recomendacao": {
+                "beneficio_fiscal_estimado": 450000,
+                "score_esg": 88,
+                "payback_consolidado_meses": 28
+              },
+              "diferenca": {
+                "beneficio_fiscal_estimado": null,
+                "score_esg": 23,
+                "payback_consolidado_meses": -22
+              }
+            }
+          ],
+          "priorizacao": [
+            {
+              "id": "PRJ-004",
+              "nome": "Algoritmo de Otimização Energética Dinâmica para Fornos de Tratamento Térmico Contínuo",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Muito baixo (projeto concluído com validação operacional em TRL 7)",
+                "potencial_fomento": "Alto (elegível à Lei do Bem e linhas de crédito verde/descarbonização)",
+                "aderencia_estrategica": "Crítica (impacto direto em custos energéticos e emissões de carbono)",
+                "impacto_esg": "Elevado com evidência comprovada (11,4% gás / 8,2% eletricidade)",
+                "retorno_financeiro": "Retorno imediato via redução de OPEX energético e benefício fiscal líquido de R$ 101.745,00",
+                "viabilidade_tecnica": "Comprovada em operação contínua"
+              },
+              "justificativa": "Projeto concluído com excelente documentação probatória de PD&I, retorno financeiro recorrente e comprovação empírica de descarbonização, devendo servir de referência para o portfólio."
+            },
+            {
+              "id": "PRJ-002",
+              "nome": "Formulação de Biopolímero Compósito Reforçado com Fibras Naturais de Sisal para Componentes Internos",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Baixo (projeto concluído com protótipo validado em TRL 7)",
+                "potencial_fomento": "Muito alto (depósito de patente, parceria Embrapii e alta atratividade para fundos de bioeconomia)",
+                "aderencia_estrategica": "Alta (diferenciação tecnológica mundial e substituição de derivados de petróleo)",
+                "impacto_esg": "Alto potencial em economia circular e redução de pegada fóssil",
+                "retorno_financeiro": "Maior volume de benefício fiscal da carteira (R$ 228.582,00) e redução de custo de insumos em 14%",
+                "viabilidade_tecnica": "Validada em escala piloto e testes industriais"
+              },
+              "justificativa": "Gera o maior benefício fiscal unitário do portfólio e detém propriedade intelectual protegida via pedido de patente de invenção junto ao INPI."
+            },
+            {
+              "id": "PRJ-001",
+              "nome": "Sistema Autônomo de Inspeção Visual por Visão Computacional e IA Edge",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Moderado (em andamento, dependente de calibração em linha de estampagem)",
+                "potencial_fomento": "Alto (parceria com universidade/ICT e incentivo à propriedade intelectual de software)",
+                "aderencia_estrategica": "Alta (transformação digital da manufatura e aumento de produtividade)",
+                "impacto_esg": "Moderado (redução de refugo metálico e desperdício industrial)",
+                "retorno_financeiro": "Economia anual projetada de R$ 1,45 milhão em sucata e R$ 172.380,00 de benefício fiscal",
+                "viabilidade_tecnica": "TRL 6 demonstrado em bancada industrial"
+              },
+              "justificativa": "Apresenta o maior potencial de geração de economia anual operacional direta (R$ 1,45M) aliado a robusta comprovação de incerteza técnica em IA de borda."
+            },
+            {
+              "id": "PRJ-003",
+              "nome": "Plataforma de Gêmeo Digital e Manutenção Preditiva para Prensas Hidráulicas de Alta Tonelagem",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Médio (desafio de convergência matemática das redes PINN)",
+                "potencial_fomento": "Moderado a Alto (agrupamento 101 de manufatura avançada)",
+                "aderencia_estrategica": "Alta (aumento de disponibilidade de máquinas críticas)",
+                "impacto_esg": "Moderado (prevenção de falhas severas e contenção de vazamentos)",
+                "retorno_financeiro": "Redução de 55% em paradas não programadas e R$ 129.009,60 de benefício fiscal",
+                "viabilidade_tecnica": "Conceito validado em ambiente relevante (TRL 5)"
+              },
+              "justificativa": "Fortalece a infraestrutura física fabril e atua em sinergia com o PRJ-004 no Agrupamento 101."
+            },
+            {
+              "id": "PRJ-006",
+              "nome": "Assistente Corporativo de Engenharia Baseado em LLMs Locais e Grafos de Conhecimento Técnico (RAG)",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Médio (necessidade de curadoria contínua de bases legadas e restrição de alucinações)",
+                "potencial_fomento": "Moderado (foco em IA soberana e privada)",
+                "aderencia_estrategica": "Alta (vinculado à meta corporativa C1 de aumento de receita inovadora)",
+                "impacto_esg": "Moderado em Governança (proteção de dados confidenciais e conformidade)",
+                "retorno_financeiro": "Benefício fiscal de R$ 110.323,20 e redução de 42% no tempo de engenharia",
+                "viabilidade_tecnica": "Validação funcional com 40 engenheiros (TRL 5)"
+              },
+              "justificativa": "Estratégico para governança e produtividade intelectual, vinculado diretamente à meta de faturamento de novos produtos C1."
+            },
+            {
+              "id": "PRJ-005",
+              "nome": "Sistema de Rastreabilidade Logística Intra-Fábrica com Tecnologia UWB e Fusão Sensorial",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Moderado a Alto (interferências eletromagnéticas em ambientes industriais com alta densidade metálica)",
+                "potencial_fomento": "Moderado",
+                "aderencia_estrategica": "Média (otimização de intralogística)",
+                "impacto_esg": "Baixo a moderado (segurança viária interna)",
+                "retorno_financeiro": "Benefício fiscal de R$ 79.396,80 e redução de 27% em tempo de abastecimento",
+                "viabilidade_tecnica": "TRL 5 demonstrado em área logística piloto"
+              },
+              "justificativa": "Importante para eficiência de movimentação fabril, embora possua menor valor agregado fiscal e tecnológico que os demais projetos de IA."
+            },
+            {
+              "id": "PRJ-007",
+              "nome": "DATA CENTER",
+              "posicao_atual": null,
+              "posicao_recomendada": null,
+              "fatores": {
+                "risco_execucao": "Alto (custos de CAPEX civil, disponibilidade de infraestrutura e viabilidade energética)",
+                "potencial_fomento": "Baixo na configuração atual de PD&I (possível aderência a crédito de infraestrutura)",
+                "aderencia_estrategica": "Divergente (enquadrado como prioridade mas sem descrição técnica detalhada)",
+                "impacto_esg": "Crítico / Contraditório (vinculado à meta de redução de CO2 com score zerado e alta demanda de potência)",
+                "retorno_financeiro": "Payback rápido declarado (20 meses), mas sem fundamentação de receita operacional verificável",
+                "viabilidade_tecnica": "Informações insuficientes"
+              },
+              "justificativa": "Requer reestruturação cadastral imediata. Não deve ser submetido à Lei do Bem sob risco de glosa fiscal, e sua associação à meta de redução de carbono demanda fundamentação em energia renovável."
+            }
+          ],
+          "calendario_acao": [
+            {
+              "acao": "Auditar segregação contábil das contas de despesas (conta 3.1.02.000) e validar documentação dos 4 trimestres de entrevistas técnicas para fechamento do Ano-Base 2025",
+              "projetos_relacionados": [
+                "PRJ-001",
+                "PRJ-002",
+                "PRJ-003",
+                "PRJ-004",
+                "PRJ-005",
+                "PRJ-006"
+              ],
+              "prazo": "2026-03-31",
+              "tipo_marco": "fechamento_ano_base",
+              "origem_prazo": "referencia_legal_a_validar",
+              "criticidade": "critico"
+            },
+            {
+              "acao": "Concluir homologação fabril e transição operacional do Sistema de Rastreabilidade UWB",
+              "projetos_relacionados": [
+                "PRJ-005"
+              ],
+              "prazo": "2026-04-30",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            },
+            {
+              "acao": "Encerrar ciclo de desenvolvimento experimental do assistente corporativo GraphRAG e consolidar testes com equipe de DFMEA",
+              "projetos_relacionados": [
+                "PRJ-006"
+              ],
+              "prazo": "2026-05-31",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            },
+            {
+              "acao": "Finalizar testes industriais contínuos (24/7) do sistema de visão computacional em borda e protocolar registro de software",
+              "projetos_relacionados": [
+                "PRJ-001"
+              ],
+              "prazo": "2026-06-30",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "alto"
+            },
+            {
+              "acao": "Transmitir formulário oficial (FormP&D - MCTI) dos dispêndios de PD&I do Ano-Base 2025",
+              "projetos_relacionados": [
+                "PRJ-001",
+                "PRJ-002",
+                "PRJ-003",
+                "PRJ-004",
+                "PRJ-005",
+                "PRJ-006"
+              ],
+              "prazo": "2026-07-31",
+              "tipo_marco": "prestacao_contas",
+              "origem_prazo": "referencia_legal_a_validar",
+              "criticidade": "critico"
+            },
+            {
+              "acao": "Finalizar implantação do Gêmeo Digital das prensas hidráulicas e integração de telemetria",
+              "projetos_relacionados": [
+                "PRJ-003"
+              ],
+              "prazo": "2026-09-30",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "alto"
+            },
+            {
+              "acao": "Revisar escopo técnico, viabilidade locacional e matriz energética do projeto DATA CENTER antes do início das obras civis",
+              "projetos_relacionados": [
+                "PRJ-007"
+              ],
+              "prazo": "2026-11-27",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "alto"
+            },
+            {
+              "acao": "Apurar entrega das metas corporativas M1 (tCO2) e C1 (Receita de Inovação)",
+              "projetos_relacionados": [
+                "PRJ-004",
+                "PRJ-006",
+                "PRJ-007"
+              ],
+              "prazo": "2027-12-31",
+              "tipo_marco": "outro",
+              "origem_prazo": "dados_plataforma",
+              "criticidade": "medio"
+            }
+          ],
+          "risco": {
+            "nivel": "alto",
+            "descricao": "Risco de glosa tributária e inconsistência cadastral caso o projeto PRJ-007 (DATA CENTER) seja declarado como PD&I na Lei do Bem sem respaldo de incerteza técnica; risco de apontamento em auditoria ESG pela ausência de evidências nos projetos cadastrados com notas idênticas e sem indicadores medidos.",
+            "projetos_relacionados": [
+              "PRJ-007",
+              "PRJ-001",
+              "PRJ-005"
+            ]
+          },
+          "oportunidade": {
+            "descricao": "Monetização imediata de R$ 821.436,60 em deduções de IRPJ/CSLL para o Ano-Base 2025, ampliação de captação em linhas verdes/financiamento reembolsável subsidiado ancorado nos resultados de eficiência comprovada do PRJ-004 e na patente do biopolímero PRJ-002.",
+            "total_projetos": 6,
+            "beneficio_estimado": 821436.6,
+            "moeda": "BRL"
+          }
+        }
+      },
+      "metadados": {
+        "data_analise": "2026-11-27T00:00:00Z",
+        "qualidade_dados": "media",
+        "confianca_geral": 84,
+        "limitacoes": [
+          "Ausência de atividades e horas de pesquisadores detalhadas na entidade activities da plataforma",
+          "Valores de ESG (70/65/75) atribuídos de modo padronizado nos projetos PRJ-001 a PRJ-006, sem rastreabilidade de evidências primárias para social e governança",
+          "Cálculo de benefício fiscal plurianual para os horizontes de 24 e 36 meses limitado pela ausência de projeções orçamentárias de dispêndios de PD&I além de 2025",
+          "Projeto PRJ-007 cadastrado com lacunas críticas de escopo técnico, atividades e justificativa metodológica"
+        ]
+      }
+    }
+  ],
+  "dismissedAlerts": [
+    "goal-M1",
+    "cgoal-C1"
+  ]
+}

@@ -13,20 +13,23 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { projects, statusLabel, type ProjectStatus, formatBRL } from "@/lib/mock-data";
+import { getProjectsFn } from "@/lib/portfolio.functions";
+import { formatBRL, statusLabel, type ProjectStatus } from "@/lib/types";
 import { Plus, Search, ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/_app/projetos/")({
   head: () => ({
     meta: [
       { title: "Projetos · Gestão de Portfólio Inteligente" },
-      { name: "description", content: "Portfólio completo de projetos com score, status e aderência ESG." },
+      { name: "description", content: "Portfólio completo de projetos com score, status e metas ESG." },
     ],
   }),
+  loader: () => getProjectsFn(),
   component: ProjetosList,
 });
 
 function ProjetosList() {
+  const projects = Route.useLoaderData();
   const [q, setQ] = useState("");
   const [status, setStatus] = useState<ProjectStatus | "todos">("todos");
   const [pdi, setPdi] = useState<"todos" | "sim" | "nao">("todos");
@@ -39,7 +42,7 @@ function ProjetosList() {
       if (q && !`${p.nome} ${p.id} ${p.codigo} ${p.area}`.toLowerCase().includes(q.toLowerCase())) return false;
       return true;
     });
-  }, [q, status, pdi]);
+  }, [projects, q, status, pdi]);
 
   return (
     <>
@@ -107,6 +110,7 @@ function ProjetosList() {
                 {p.pdi && <Badge className="bg-info/15 text-info hover:bg-info/20 text-[10px]">PD&amp;I</Badge>}
                 {p.leiDoBem === "elegivel" && <Badge className="bg-success/15 text-success hover:bg-success/20 text-[10px]">Lei do Bem</Badge>}
                 {p.leiDoBem === "parcial" && <Badge className="bg-warning/15 text-warning hover:bg-warning/20 text-[10px]">Lei do Bem · parcial</Badge>}
+                {p.leiDoBem === "avaliar" && <Badge variant="outline" className="text-[10px]">Lei do Bem · a avaliar</Badge>}
                 {p.atrasado && <Badge className="bg-destructive/15 text-destructive hover:bg-destructive/20 text-[10px]">Atrasado</Badge>}
               </div>
               <p className="mt-1 font-semibold text-foreground group-hover:text-primary">{p.nome}</p>

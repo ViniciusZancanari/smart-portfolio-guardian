@@ -4,11 +4,13 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { PageTitle } from "@/components/app-shell";
-import { projects, statusLabel, esgGoals, fundings, formatBRL } from "@/lib/mock-data";
+import { getPortfolioDatabaseFn } from "@/lib/portfolio.functions";
+import { formatBRL, statusLabel } from "@/lib/types";
 import {
   FolderKanban,
   AlertTriangle,
   Target,
+  Building2,
   Landmark,
   Plus,
   Sparkles,
@@ -23,16 +25,22 @@ export const Route = createFileRoute("/_app/dashboard")({
       { name: "description", content: "Visão consolidada do portfólio: projetos ativos, atrasos, metas ESG e financiamentos." },
     ],
   }),
+  loader: () => getPortfolioDatabaseFn(),
   component: Dashboard,
 });
 
 function Dashboard() {
+  const { projects, esgGoals, companyGoals, fundings, analyses } = Route.useLoaderData();
+
   const ativos = projects.filter((p) => !["encerrado", "suspenso"].includes(p.status)).length;
   const atrasados = projects.filter((p) => p.atrasado).length;
-  const metasRisco = esgGoals.filter((m) => m.progresso < 35).length;
+  const metasRisco =
+    esgGoals.filter((m) => m.progresso < 35).length +
+    companyGoals.filter((m) => m.progresso < 35).length;
   const fundingVigente = fundings.filter((f) => f.status === "Vigente");
   const totalFunding = fundingVigente.reduce((s, f) => s + f.valorAprovado, 0);
   const recentes = [...projects].sort((a, b) => b.atualizadoEm.localeCompare(a.atualizadoEm)).slice(0, 4);
+  const latestAnalysis = analyses[0];
 
   const kpis = [
     {
@@ -51,9 +59,9 @@ function Dashboard() {
     },
     {
       icon: Target,
-      label: "Metas ESG em risco",
+      label: "Metas em risco",
       value: metasRisco,
-      hint: `${esgGoals.length} metas monitoradas`,
+      hint: `${esgGoals.length} ESG · ${companyGoals.length} empresa`,
       tone: "text-warning",
     },
     {
@@ -167,6 +175,11 @@ function Dashboard() {
                 </div>
               </Link>
             ))}
+            {recentes.length === 0 && (
+              <p className="py-8 text-center text-sm text-muted-foreground">
+                Nenhum projeto cadastrado ainda.
+              </p>
+            )}
           </CardContent>
         </Card>
 
@@ -180,6 +193,7 @@ function Dashboard() {
               { to: "/projetos/novo", label: "Cadastrar novo projeto", icon: Plus },
               { to: "/analise", label: "Gerar análise inteligente", icon: Sparkles },
               { to: "/metas", label: "Atualizar metas ESG", icon: Target },
+              { to: "/metas-empresa", label: "Atualizar metas da empresa", icon: Building2 },
               { to: "/financiamento", label: "Ver financiamentos", icon: Landmark },
             ].map((a) => {
               const Icon = a.icon;
@@ -203,7 +217,9 @@ function Dashboard() {
                 <TrendingUp className="h-4 w-4" /> Insight IA
               </div>
               <p className="mt-2 text-sm">
-                3 projetos concentram 71% do impacto ESG projetado. Priorize revisão de escopo em <b>PRJ-001</b>.
+                {latestAnalysis
+                  ? latestAnalysis.recomendacaoPrincipal
+                  : `${ativos} projetos ativos no portfólio. Gere uma análise inteligente para recomendações detalhadas.`}
               </p>
             </div>
           </CardContent>

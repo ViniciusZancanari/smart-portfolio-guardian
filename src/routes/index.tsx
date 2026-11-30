@@ -36,8 +36,8 @@ function LoginPage() {
       <div className="relative z-10 grid w-full max-w-5xl gap-8 lg:grid-cols-2 lg:items-center">
         <div className="hidden text-primary-foreground lg:block">
           <div className="mb-8 flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-foreground/15 backdrop-blur-sm">
-              <span className="text-2xl">▶</span>
+            <div className="flex items-center rounded-xl bg-white/95 px-3.5 py-1.5 shadow-sm">
+              <img src="/abgi-logo.png" alt="ABGi" className="h-8 w-auto" />
             </div>
             <span className="text-3xl font-semibold tracking-tight">
               Gestão <span className="font-light">de Portfólio.</span>
@@ -66,6 +66,7 @@ function LoginPage() {
 
         <Card className="border-0 bg-card/95 p-8 shadow-elevated backdrop-blur-md">
           <div className="mb-6">
+            <img src="/abgi-logo.png" alt="ABGi" className="mb-4 h-7 w-auto lg:hidden" />
             <h2 className="text-brand-gradient text-2xl font-semibold uppercase tracking-wide">
               Acesso à Plataforma
             </h2>
