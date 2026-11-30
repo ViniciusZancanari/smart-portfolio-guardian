@@ -583,6 +583,67 @@ function stripJsonFences(text: string): string {
   return match ? match[1].trim() : trimmed;
 }
 
+function normalizeAlavancagemParcerias(raw: UnknownRecord): import("./types").AlavancagemParcerias {
+  const projetos = Array.isArray(raw.projetos)
+    ? raw.projetos.map((item) => {
+        const p = asRecord(item);
+        const parceiros = Array.isArray(p.parceiros_sugeridos)
+          ? p.parceiros_sugeridos.map((pItem) => {
+              const ps = asRecord(pItem);
+              return {
+                nome: asNullableString(ps.nome),
+                tipo: asString(ps.tipo, "outro"),
+                area_competencia: asString(ps.area_competencia),
+                origem_sugestao: asString(ps.origem_sugestao, "perfil_sem_base_de_parceiros"),
+                justificativa_aderencia: asString(ps.justificativa_aderencia),
+                evidencias: asStringArray(ps.evidencias),
+              };
+            })
+          : [];
+        const fomentos = Array.isArray(p.fomentos_compativeis)
+          ? p.fomentos_compativeis.map((fItem) => {
+              const f = asRecord(fItem);
+              return {
+                fonte: asString(f.fonte),
+                modalidade: asString(f.modalidade),
+                saldo_disponivel: asNullableNumber(f.saldo_disponivel),
+                vigencia_fim: asNullableString(f.vigencia_fim),
+                status: asString(f.status),
+                criterios_atendidos: asStringArray(f.criterios_atendidos),
+                criterios_pendentes: asStringArray(f.criterios_pendentes),
+                exige_parceria_ict: typeof f.exige_parceria_ict === "boolean" ? f.exige_parceria_ict : null,
+              };
+            })
+          : [];
+        return {
+          id: asString(p.id),
+          nome: asString(p.nome),
+          trl: asNullableNumber(p.trl),
+          origem_trl: asString(p.origem_trl, "cadastrado"),
+          tema_identificado: asStringArray(p.tema_identificado),
+          justificativa_necessidade_parceria: asString(p.justificativa_necessidade_parceria),
+          parceiros_sugeridos: parceiros,
+          fomentos_compativeis: fomentos,
+          potencial_alavancagem: asString(p.potencial_alavancagem, "informacoes_insuficientes"),
+          ganho_esperado: asString(p.ganho_esperado),
+          trl_alvo_com_parceria: asNullableNumber(p.trl_alvo_com_parceria),
+          proximos_passos: asStringArray(p.proximos_passos),
+          confianca: clampScore(p.confianca, 0),
+        };
+      })
+    : [];
+
+  return {
+    titulo: asString(raw.titulo, "Projetos com TRL < 5: parceria e fomento"),
+    criterio_trl: Math.max(1, Math.round(asNumber(raw.criterio_trl, 5))),
+    total_projetos_elegiveis: Math.max(0, Math.round(asNumber(raw.total_projetos_elegiveis, projetos.length))),
+    base_parceiros_disponivel: raw.base_parceiros_disponivel === true,
+    base_fomentos_disponivel: raw.base_fomentos_disponivel === true,
+    descricao: asString(raw.descricao),
+    projetos,
+  };
+}
+
 export function normalizeGeminiDashboardPayload(
   rawPayload: unknown,
   db: PortfolioDatabase,
@@ -595,6 +656,7 @@ export function normalizeGeminiDashboardPayload(
   const dash = asRecord(root.dashboard);
   const leiRaw = asRecord(dash.enquadramento_lei_do_bem);
   const agrRaw = asRecord(dash.agrupamento_projetos);
+  const alavRaw = asRecord(dash.alavancagem_parcerias);
   const esgRaw = asRecord(dash.aderencia_esg);
   const perspRaw = asRecord(dash.perspectiva_futura);
   const metaRaw = asRecord(root.metadados);
@@ -697,6 +759,7 @@ export function normalizeGeminiDashboardPayload(
           fatores: {
             risco_execucao: asString(f.risco_execucao),
             potencial_fomento: asString(f.potencial_fomento),
+            alavancagem_parceria_fomento: asString(f.alavancagem_parceria_fomento),
             aderencia_estrategica: asString(f.aderencia_estrategica),
             impacto_esg: asString(f.impacto_esg),
             retorno_financeiro: asString(f.retorno_financeiro),
@@ -737,6 +800,7 @@ export function normalizeGeminiDashboardPayload(
       titulo: asString(agrRaw.titulo, "Agrupamento de projetos"),
       grupos,
     },
+    alavancagem_parcerias: normalizeAlavancagemParcerias(alavRaw),
     aderencia_esg: {
       titulo: asString(esgRaw.titulo, "Aderência ESG"),
       escala: asNumber(esgRaw.escala, 100),

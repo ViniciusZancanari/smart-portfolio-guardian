@@ -1,6 +1,6 @@
 # Documentação Técnica — Configuração da IA e Prompt do Sistema
 
-> Projeto: **Smart Portfolio Guardian**
+> Projeto: **gestão automática e inteligente de portfólio**
 > Arquivo principal: `src/lib/gemini.server.ts`
 
 ---

@@ -270,6 +270,52 @@ export type PerspectivaCenario = {
   diferenca: CenarioValores;
 };
 
+export type AlavancagemParceiroSugerido = {
+  nome: string | null;
+  tipo: string;
+  area_competencia: string;
+  origem_sugestao: string;
+  justificativa_aderencia: string;
+  evidencias: string[];
+};
+
+export type AlavancagemFomentoCompativel = {
+  fonte: string;
+  modalidade: string;
+  saldo_disponivel: number | null;
+  vigencia_fim: string | null;
+  status: string;
+  criterios_atendidos: string[];
+  criterios_pendentes: string[];
+  exige_parceria_ict: boolean | null;
+};
+
+export type AlavancagemProjetoItem = {
+  id: string;
+  nome: string;
+  trl: number | null;
+  origem_trl: string;
+  tema_identificado: string[];
+  justificativa_necessidade_parceria: string;
+  parceiros_sugeridos: AlavancagemParceiroSugerido[];
+  fomentos_compativeis: AlavancagemFomentoCompativel[];
+  potencial_alavancagem: string;
+  ganho_esperado: string;
+  trl_alvo_com_parceria: number | null;
+  proximos_passos: string[];
+  confianca: number;
+};
+
+export type AlavancagemParcerias = {
+  titulo: string;
+  criterio_trl: number;
+  total_projetos_elegiveis: number;
+  base_parceiros_disponivel: boolean;
+  base_fomentos_disponivel: boolean;
+  descricao: string;
+  projetos: AlavancagemProjetoItem[];
+};
+
 export type PerspectivaPriorizacaoItem = {
   id: string;
   nome: string;
@@ -278,6 +324,7 @@ export type PerspectivaPriorizacaoItem = {
   fatores: {
     risco_execucao: string;
     potencial_fomento: string;
+    alavancagem_parceria_fomento: string;
     aderencia_estrategica: string;
     impacto_esg: string;
     retorno_financeiro: string;
@@ -308,6 +355,7 @@ export type AnalysisDashboard = {
     titulo: string;
     grupos: AgrupamentoGrupo[];
   };
+  alavancagem_parcerias: AlavancagemParcerias;
   aderencia_esg: {
     titulo: string;
     escala: number;

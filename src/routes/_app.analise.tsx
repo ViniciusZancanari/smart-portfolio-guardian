@@ -14,13 +14,14 @@ import {
 } from "@/components/ui/table";
 import { PageTitle } from "@/components/app-shell";
 import { generateAnalysisFn, getPortfolioDatabaseFn } from "@/lib/portfolio.functions";
-import { formatBRL, type AnalysisCluster } from "@/lib/types";
+import { formatBRL, type AnalysisCluster, type AlavancagemProjetoItem } from "@/lib/types";
 import {
   AlertTriangle,
   CalendarClock,
   CheckCircle2,
   Download,
   FileCheck2,
+  Handshake,
   History,
   Layers,
   Leaf,
@@ -289,7 +290,155 @@ function Analise() {
             </Card>
           </div>
 
-          {/* 3. Aderência ESG */}
+          {/* 3. Alavancagem TRL < 5: Parceria e Fomento */}
+          {(dash.alavancagem_parcerias?.projetos?.length ?? 0) > 0 && (
+            <Card className="border-border/60 shadow-card">
+              <CardHeader>
+                <CardTitle className="flex flex-wrap items-center justify-between gap-2 text-base">
+                  <span className="flex items-center gap-2">
+                    <Handshake className="h-4 w-4 text-primary" />
+                    {dash.alavancagem_parcerias.titulo}
+                  </span>
+                  <div className="flex items-center gap-2 text-xs">
+                    <Badge variant="secondary">
+                      {dash.alavancagem_parcerias.total_projetos_elegiveis} projeto(s) elegível(is)
+                    </Badge>
+                    <Badge variant="outline">TRL &lt; {dash.alavancagem_parcerias.criterio_trl}</Badge>
+                  </div>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3">
+                {dash.alavancagem_parcerias.descricao && (
+                  <p className="text-sm text-muted-foreground">{dash.alavancagem_parcerias.descricao}</p>
+                )}
+                {dash.alavancagem_parcerias.projetos.map((proj) => (
+                  <div key={`${proj.id}-alav`} className="rounded-lg border border-border/60 p-3 text-sm">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <div>
+                        <Link
+                          to="/projetos/$id"
+                          params={{ id: proj.id }}
+                          className="font-medium hover:text-primary"
+                        >
+                          {proj.nome}
+                        </Link>
+                        <p className="text-xs text-muted-foreground">
+                          {proj.id} · TRL {proj.trl ?? "?"}{" "}
+                          <span className="opacity-70">({proj.origem_trl})</span>
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <Badge
+                          className={
+                            proj.potencial_alavancagem === "alto"
+                              ? "bg-success/15 text-success"
+                              : proj.potencial_alavancagem === "moderado"
+                                ? "bg-warning/15 text-warning"
+                                : "bg-muted text-muted-foreground"
+                          }
+                        >
+                          {proj.potencial_alavancagem}
+                        </Badge>
+                        <Badge variant="outline" className="text-[10px]">
+                          Confiança {proj.confianca}%
+                        </Badge>
+                      </div>
+                    </div>
+
+                    {proj.tema_identificado.length > 0 && (
+                      <div className="mt-2 flex flex-wrap gap-1.5">
+                        {proj.tema_identificado.map((t) => (
+                          <Badge key={t} variant="secondary" className="text-[10px]">
+                            {t}
+                          </Badge>
+                        ))}
+                      </div>
+                    )}
+
+                    {proj.justificativa_necessidade_parceria && (
+                      <p className="mt-2 text-xs text-muted-foreground">
+                        <b>Necessidade de parceria:</b> {proj.justificativa_necessidade_parceria}
+                      </p>
+                    )}
+
+                    {proj.ganho_esperado && (
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        <b>Ganho esperado:</b> {proj.ganho_esperado}
+                        {proj.trl_alvo_com_parceria != null && (
+                          <span> · TRL alvo: <b>{proj.trl_alvo_com_parceria}</b></span>
+                        )}
+                      </p>
+                    )}
+
+                    {proj.parceiros_sugeridos.length > 0 && (
+                      <div className="mt-2 space-y-1">
+                        <p className="text-xs font-semibold">Parceiros sugeridos:</p>
+                        {proj.parceiros_sugeridos.map((ps, idx) => (
+                          <div key={idx} className="rounded bg-muted/30 p-2 text-xs">
+                            <span className="font-medium">
+                              {ps.nome ?? "Perfil recomendado"}{" "}
+                              <Badge variant="outline" className="ml-1 text-[10px]">{ps.tipo}</Badge>
+                            </span>
+                            {ps.area_competencia && (
+                              <span className="text-muted-foreground"> · {ps.area_competencia}</span>
+                            )}
+                            {ps.justificativa_aderencia && (
+                              <p className="mt-0.5 text-muted-foreground">{ps.justificativa_aderencia}</p>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    {proj.fomentos_compativeis.length > 0 && (
+                      <div className="mt-2 space-y-1">
+                        <p className="text-xs font-semibold">Fomentos compatíveis:</p>
+                        {proj.fomentos_compativeis.map((fm, idx) => (
+                          <div key={idx} className="rounded bg-muted/30 p-2 text-xs">
+                            <span className="font-medium">{fm.fonte}</span>
+                            <span className="text-muted-foreground">
+                              {" · "}{fm.modalidade}
+                              {fm.saldo_disponivel != null && ` · Saldo: ${formatBRL(fm.saldo_disponivel)}`}
+                              {fm.vigencia_fim && ` · Até: ${fm.vigencia_fim}`}
+                              {fm.status && ` · ${fm.status}`}
+                            </span>
+                            {fm.exige_parceria_ict != null && (
+                              <Badge variant="outline" className="ml-1 text-[10px]">
+                                ICT {fm.exige_parceria_ict ? "obrigatório" : "não exigido"}
+                              </Badge>
+                            )}
+                            {fm.criterios_atendidos.length > 0 && (
+                              <p className="mt-0.5 text-muted-foreground">
+                                ✓ {fm.criterios_atendidos.join(" · ")}
+                              </p>
+                            )}
+                            {fm.criterios_pendentes.length > 0 && (
+                              <p className="text-muted-foreground">
+                                ⚠ Pendente: {fm.criterios_pendentes.join(" · ")}
+                              </p>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    {proj.proximos_passos.length > 0 && (
+                      <div className="mt-2">
+                        <p className="text-xs font-semibold">Próximos passos:</p>
+                        <ul className="mt-0.5 list-disc pl-4 text-xs text-muted-foreground">
+                          {proj.proximos_passos.map((step, idx) => (
+                            <li key={idx}>{step}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+          )}
+
+          {/* 4. Aderência ESG */}
           <Card className="border-border/60 shadow-card">
             <CardHeader>
               <CardTitle className="flex flex-wrap items-center justify-between gap-2 text-base">
@@ -537,6 +686,11 @@ function Analise() {
                           </Badge>
                         </div>
                         <p className="mt-1 text-muted-foreground">{item.justificativa}</p>
+                        {item.fatores.alavancagem_parceria_fomento && (
+                          <p className="mt-1 text-muted-foreground">
+                            <b>Alavancagem parceria/fomento:</b> {item.fatores.alavancagem_parceria_fomento}
+                          </p>
+                        )}
                       </div>
                     ))}
                   </div>
